@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MetaTFT Mùa 19 - Tự Động Cập Nhật</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #131418;
+      color: #e4e4e7;
+      font-family: 'Inter', sans-serif;
+    }
+    .cost-border-1 { border: 2px solid #71717a; }
+    .cost-border-2 { border: 2px solid #22c55e; }
+    .cost-border-3 { border: 2px solid #3b82f6; }
+    .cost-border-4 { border: 2px solid #a855f7; }
+    .cost-border-5 { border: 2px solid #eab308; }
+    .cost-border-7 {
+      border: 2px solid transparent;
+      background-image: linear-gradient(#18181b, #18181b), linear-gradient(135deg, #ec4899, #eab308, #22d3ee);
+      background-origin: border-box;
+      background-clip: content-box, border-box;
+    }
+    .tier-Splus { background-color: #ff7f7f; color: #18181b; }
+    .tier-S { background-color: #ffbf7f; color: #18181b; }
+    .tier-A { background-color: #ffff7f; color: #18181b; }
+    .hex-tile {
+      clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    }
+    .custom-scroll::-webkit-scrollbar { height: 6px; width: 6px; }
+    .custom-scroll::-webkit-scrollbar-track { background: #18181b; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: #3f3f46; border-radius: 3px; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Header chuẩn MetaTFT -->
+  <header class="bg-[#18191e] border-b border-[#27272a] sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 h-14 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-6">
+        <div class="flex items-center gap-2 font-extrabold text-lg tracking-tight text-white">
+          <span class="w-7 h-7 rounded bg-cyan-500/20 border border-cyan-400 flex items-center justify-center text-cyan-400 text-sm">M</span>
+          <span>MetaTFT <span class="text-xs font-semibold text-cyan-400 bg-cyan-950/60 px-2 py-0.5 rounded ml-1" id="header-set-badge">Mùa 19</span></span>
+        </div>
+        <nav class="flex items-center gap-1 text-sm font-medium overflow-x-auto">
+          <button onclick="switchTab('comps')" id="nav-comps" class="nav-btn px-3 py-4 border-b-2 border-cyan-400 text-white whitespace-nowrap">Đội Hình</button>
+          <button onclick="switchTab('units')" id="nav-units" class="nav-btn px-3 py-4 border-b-2 border-transparent text-zinc-400 hover:text-white whitespace-nowrap">Tướng (Live API)</button>
+          <button onclick="switchTab('encounters')" id="nav-encounters" class="nav-btn px-3 py-4 border-b-2 border-transparent text-zinc-400 hover:text-white whitespace-nowrap">Vòng Kỳ Ngộ</button>
+          <button onclick="switchTab('unlocks')" id="nav-unlocks" class="nav-btn px-3 py-4 border-b-2 border-transparent text-zinc-400 hover:text-white whitespace-nowrap">Mở Khóa Tướng</button>
+          <button onclick="switchTab('traits')" id="nav-traits" class="nav-btn px-3 py-4 border-b-2 border-transparent text-zinc-400 hover:text-white whitespace-nowrap">Tộc & Hệ</button>
+        </nav>
+      </div>
+
+      <div class="hidden md:flex items-center gap-3 text-xs text-zinc-400">
+        <span class="flex items-center gap-1.5 bg-[#202229] border border-[#2e303a] px-2.5 py-1 rounded">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>Patch <strong class="text-white" id="patch-label">19.1c</strong></span>
+        </span>
+        <span id="sync-time" class="text-zinc-500">Đang đồng bộ...</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl w-full mx-auto px-4 py-5 flex-1">
+
+    <!-- TAB 1: ĐỘI HÌNH META -->
+    <section id="tab-comps" class="space-y-4">
+      <div class="bg-[#18191e] border border-[#27272a] rounded-lg p-3 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <input type="text" id="comp-search" oninput="renderComps()" placeholder="Tìm tên đội hình hoặc tướng..." class="bg-[#22242c] border border-[#323540] text-sm text-white rounded px-3 py-1.5 w-60 focus:outline-none focus:border-cyan-400" />
+          <select id="tier-filter" onchange="renderComps()" class="bg-[#22242c] border border-[#323540] text-sm text-white rounded px-3 py-1.5">
+            <option value="ALL">Tất cả Bậc (Tier)</option>
+            <option value="S+">Bậc S+</option>
+            <option value="S">Bậc S</option>
+          </select>
+        </div>
+        <!-- Chú thích màu viền giá 1 sao -->
+        <div class="flex flex-wrap items-center gap-3 text-xs text-zinc-400">
+          <span class="font-medium text-zinc-300">Viền giá 1★:</span>
+          <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-sm bg-[#71717a]"></i>1V</span>
+          <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-sm bg-[#22c55e]"></i>2V</span>
+          <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-sm bg-[#3b82f6]"></i>3V</span>
+          <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-sm bg-[#a855f7]"></i>4V</span>
+          <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-sm bg-[#eab308]"></i>5V</span>
+          <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-sm bg-gradient-to-r from-pink-500 via-yellow-400 to-cyan-400"></i>7V</span>
+        </div>
+      </div>
+
+      <div id="comps-container" class="space-y-2.5"></div>
+    </section>
+
+    <!-- TAB 2: DANH SÁCH TƯỚNG TỰ ĐỘNG TỪ API -->
+    <section id="tab-units" class="hidden space-y-4">
+      <div class="bg-[#18191e] border border-[#27272a] rounded-lg p-3 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <input type="text" id="unit-search" oninput="renderLiveUnits()" placeholder="Tìm tướng hoặc tộc/hệ..." class="bg-[#22242c] border border-[#323540] text-sm text-white rounded px-3 py-1.5 w-60 focus:outline-none focus:border-cyan-400" />
+          <select id="unit-cost-filter" onchange="renderLiveUnits()" class="bg-[#22242c] border border-[#323540] text-sm text-white rounded px-3 py-1.5">
+            <option value="ALL">Tất cả giá tiền</option>
+            <option value="1">1 Vàng</option>
+            <option value="2">2 Vàng</option>
+            <option value="3">3 Vàng</option>
+            <option value="4">4 Vàng</option>
+            <option value="5">5 Vàng</option>
+            <option value="7">7 Vàng</option>
+          </select>
+        </div>
+        <span class="text-xs text-zinc-400" id="unit-count-label">Đang tải dữ liệu tướng...</span>
+      </div>
+      <div id="live-units-grid" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-3"></div>
+    </section>
+
+    <!-- TAB 3: VÒNG KỲ NGỘ -->
+    <section id="tab-encounters" class="hidden grid grid-cols-1 md:grid-cols-2 gap-4"></section>
+
+    <!-- TAB 4: MỞ KHÓA TƯỚNG -->
+    <section id="tab-unlocks" class="hidden space-y-3"></section>
+
+    <!-- TAB 5: TỘC & HỆ -->
+    <section id="tab-traits" class="hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></section>
+
+  </main>
+
+  <script>
+    const ITEM_CDN = {
+      Shojin: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3161.png",
+      Titan: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3748.png",
+      Gunblade: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3146.png",
+      Morello: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3165.png",
+      Void: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3135.png",
+      Warmog: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3083.png",
+      Gargoyle: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3193.png",
+      Spirit: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3065.png",
+      IE: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3031.png",
+      LW: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3036.png",
+      BlueBuff: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3070.png",
+      DragonClaw: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/4401.png",
+      JG: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3152.png",
+      HoJ: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3003.png",
+      Archangel: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3040.png",
+      Redemption: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3107.png",
+      Nashor: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3115.png",
+      Rabadon: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3089.png",
+      Statikk: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3087.png",
+      Guinsoo: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3124.png",
+      BT: "https://ddragon.leagueoflegends.com/cdn/15.24.1/img/item/3072.png"
+    };
+
+    const CHAMP_KEY_MAP = {
+      "K'Sante": "KSante",
+      "Twisted Fate": "TwistedFate",
+      "Dr. Mundo": "DrMundo",
+      "Lee Sin": "LeeSin"
+    };
+
+    let appData = { meta: {}, comps: [], liveUnits: [], liveTraits: [], encounters: [], unlocks: [] };
+    let expandedCompId = null;
+
+    function getChampAvatarUrls(name, customUrl) {
+      const cleanKey = CHAMP_KEY_MAP[name] || name.replace(/[^a-zA-Z]/g, "");
+      const lowerKey = cleanKey.toLowerCase();
+      const urls = [];
+      if (customUrl) urls.push(customUrl);
+      urls.push(`https://cdn.metatft.com/file/metatft/champions/tft19_${lowerKey}.png`);
+      urls.push(`https://raw.communitydragon.org/latest/game/assets/ux/tft/championsplashes/tft19_${lowerKey}_square.tft_set19.png`);
+      urls.push(`https://ddragon.leagueoflegends.com/cdn/15.24.1/img/champion/${cleanKey}.png`);
+      return urls;
+    }
+
+    function createSmartImg(urls, altText, className) {
+      const img = document.createElement("img");
+      img.alt = altText;
+      img.className = className;
+      let idx = 0;
+      img.src = urls[0];
+      img.onerror = function () {
+        idx++;
+        if (idx < urls.length) {
+          img.src = urls[idx];
+        } else {
+          img.onerror = null;
+          const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64"><rect width="64" height="64" fill="#27272a"/><text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#e4e4e7" font-family="sans-serif" font-weight="bold" font-size="16">${altText.slice(0, 3).toUpperCase()}</text></svg>`;
+          img.src = "data:image/svg+xml;utf8," + encodeURIComponent(svg);
+        }
+      };
+      return img;
+    }
+
+    function buildUnitCard(u) {
+      const wrap = document.createElement("div");
+      wrap.className = "flex flex-col items-center w-[54px] select-none";
+
+      // Sao vàng/bạc phía trên
+      const starRow = document.createElement("div");
+      starRow.className = "h-3.5 flex items-center justify-center text-[10px] leading-none tracking-tighter -mb-1 z-10 font-bold drop-shadow";
+      if (u.stars === 3) {
+        starRow.classList.add("text-amber-400");
+        starRow.textContent = "★★★";
+      } else if (u.stars === 2) {
+        starRow.classList.add("text-zinc-200");
+        starRow.textContent = "★★";
+      }
+      wrap.appendChild(starRow);
+
+      // Khung vuông avatar viền theo giá 1 sao
+      const box = document.createElement("div");
+      box.className = `relative w-12 h-12 rounded-md overflow-hidden bg-zinc-900 cost-border-${u.cost || 1}`;
+      box.appendChild(createSmartImg(getChampAvatarUrls(u.name), u.name, "w-full h-full object-cover"));
+
+      // Ổ khóa mở khóa tướng Mùa 19
+      if (u.unlock) {
+        const lockBadge = document.createElement("div");
+        lockBadge.title = "Tướng cần mở khóa trong trận";
+        lockBadge.className = "absolute top-0.5 left-0.5 w-4 h-4 rounded-full bg-indigo-950/90 border border-indigo-400 flex items-center justify-center text-[9px] text-indigo-200";
+        lockBadge.textContent = "🔓";
+        box.appendChild(lockBadge);
+      }
+      wrap.appendChild(box);
+
+      // 3 ô trang bị dưới chân
+      const itemRow = document.createElement("div");
+      itemRow.className = "flex items-center justify-center gap-0.5 -mt-1.5 z-10 h-4";
+      (u.items || []).slice(0, 3).forEach(itemKey => {
+        const itemImg = document.createElement("img");
+        itemImg.src = ITEM_CDN[itemKey] || ITEM_CDN.Shojin;
+        itemImg.title = itemKey;
+        itemImg.className = "w-3.5 h-3.5 rounded-sm border border-zinc-950 bg-zinc-900 object-cover";
+        itemRow.appendChild(itemImg);
+      });
+      wrap.appendChild(itemRow);
+
+      // Tên tướng
+      const label = document.createElement("span");
+      label.className = "text-[11px] text-zinc-300 truncate w-full text-center mt-0.5";
+      label.textContent = u.name;
+      wrap.appendChild(label);
+
+      return wrap;
+    }
+
+    function renderComps() {
+      const container = document.getElementById("comps-container");
+      container.innerHTML = "";
+      const query = document.getElementById("comp-search").value.toLowerCase().trim();
+      const tierFilter = document.getElementById("tier-filter").value;
+
+      const filtered = (appData.comps || []).filter(c => {
+        if (tierFilter !== "ALL" && c.tier !== tierFilter) return false;
+        if (!query) return true;
+        const matchName = c.name.toLowerCase().includes(query);
+        const matchUnit = (c.units || []).some(u => u.name.toLowerCase().includes(query));
+        return matchName || matchUnit;
+      });
+
+      filtered.forEach(comp => {
+        const card = document.createElement("div");
+        card.className = "bg-[#1a1c23] border border-[#2a2d37] hover:border-[#3f4454] rounded-lg overflow-hidden transition";
+
+        const mainRow = document.createElement("div");
+        mainRow.className = "p-3.5 flex flex-col lg:flex-row lg:items-center justify-between gap-4 cursor-pointer";
+        mainRow.onclick = () => {
+          expandedCompId = expandedCompId === comp.id ? null : comp.id;
+          renderComps();
+        };
+
+        // Cột trái: Tier + Tên bài
+        const leftCol = document.createElement("div");
+        leftCol.className = "flex items-center gap-3 min-w-[230px]";
+        const tierCls = comp.tier === "S+" ? "tier-Splus" : comp.tier === "S" ? "tier-S" : "tier-A";
+        leftCol.innerHTML = `
+          <div class="w-9 h-9 rounded-md font-extrabold text-sm flex items-center justify-center shrink-0 ${tierCls}">${comp.tier}</div>
+          <div>
+            <div class="font-bold text-white text-[15px]">${comp.name}</div>
+            <div class="flex items-center gap-1.5 mt-1 text-[11px]">
+              <span class="px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/30 text-amber-300 font-medium">↻ ${comp.level}</span>
+              <span class="px-2 py-0.5 rounded bg-zinc-800 border border-zinc-700 text-zinc-300">${comp.diff}</span>
+            </div>
+          </div>
+        `;
+        mainRow.appendChild(leftCol);
+
+        // Cột giữa: Tộc hệ + Dàn tướng
+        const midCol = document.createElement("div");
+        midCol.className = "flex-1 overflow-x-auto custom-scroll";
+
+        const traitBar = document.createElement("div");
+        traitBar.className = "flex flex-wrap items-center gap-1.5 mb-2";
+        (comp.traits || []).forEach(t => {
+          const badge = document.createElement("span");
+          badge.className = "text-[11px] px-2 py-0.5 rounded bg-[#252832] border border-[#363a47] text-zinc-200 font-medium";
+          badge.textContent = t.name;
+          traitBar.appendChild(badge);
+        });
+        midCol.appendChild(traitBar);
+
+        const unitsRow = document.createElement("div");
+        unitsRow.className = "flex items-start gap-2 min-w-max";
+        (comp.units || []).forEach(u => unitsRow.appendChild(buildUnitCard(u)));
+        midCol.appendChild(unitsRow);
+        mainRow.appendChild(midCol);
+
+        // Cột phải: Thống kê
+        const rightCol = document.createElement("div");
+        rightCol.className = "flex items-center justify-between lg:justify-end gap-5 pt-2 lg:pt-0 border-t lg:border-t-0 border-[#272a34] shrink-0";
+        rightCol.innerHTML = `
+          <div class="text-center"><div class="text-sm font-bold text-emerald-400">${comp.avgPlace}</div><div class="text-[11px] text-zinc-400">Hạng TB</div></div>
+          <div class="text-center"><div class="text-sm font-bold text-zinc-200">${comp.pickRate}</div><div class="text-[11px] text-zinc-400">Tỷ Lệ Chọn</div></div>
+          <div class="text-center"><div class="text-sm font-bold text-rose-400">${comp.winRate}</div><div class="text-[11px] text-zinc-400">Tỷ Lệ Thắng</div></div>
+          <div class="text-center"><div class="text-sm font-bold text-emerald-400">${comp.top4}</div><div class="text-[11px] text-zinc-400">Tỷ Lệ Top 4</div></div>
+          <div class="text-zinc-400 text-xs pl-1">${expandedCompId === comp.id ? "▲" : "▼"}</div>
+        `;
+        mainRow.appendChild(rightCol);
+        card.appendChild(mainRow);
+
+        // Ngăn mở rộng chi tiết (Bàn cờ 4x7 + Lõi + Lộ trình)
+        if (expandedCompId === comp.id) {
+          const detail = document.createElement("div");
+          detail.className = "bg-[#14151a] border-t border-[#272a34] p-4 grid grid-cols-1 lg:grid-cols-12 gap-5";
+
+          // Bàn cờ 4x7
+          const boardWrap = document.createElement("div");
+          boardWrap.className = "lg:col-span-7";
+          boardWrap.innerHTML = `<div class="text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2.5">Sơ Đồ Xếp Đội Hình (4 Hàng x 7 Cột)</div>`;
+          const grid = document.createElement("div");
+          grid.className = "space-y-1.5 overflow-x-auto pb-2";
+
+          for (let r = 0; r < 4; r++) {
+            const rowDiv = document.createElement("div");
+            rowDiv.className = `flex items-center gap-1.5 ${r % 2 === 1 ? "pl-6" : ""}`;
+            for (let c = 0; c < 7; c++) {
+              const placed = (comp.units || []).find(u => u.row === r && u.col === c);
+              const cell = document.createElement("div");
+              cell.className = "w-12 h-12 hex-tile bg-[#22252f] flex items-center justify-center relative shrink-0";
+              if (placed) {
+                cell.appendChild(createSmartImg(getChampAvatarUrls(placed.name), placed.name, "w-full h-full object-cover"));
+                cell.title = `${placed.name} (Hàng ${r + 1}, Cột ${c + 1})`;
+              }
+              rowDiv.appendChild(cell);
+            }
+            grid.appendChild(rowDiv);
+          }
+          boardWrap.appendChild(grid);
+          detail.appendChild(boardWrap);
+
+          // Lõi công nghệ & Cách vận hành
+          const infoWrap = document.createElement("div");
+          infoWrap.className = "lg:col-span-5 space-y-3";
+          const augHtml = (comp.augments || []).map(a => `<span class="text-xs px-2.5 py-1 rounded bg-cyan-950/60 border border-cyan-500/30 text-cyan-200">${a}</span>`).join("");
+          infoWrap.innerHTML = `
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1.5">Lõi Công Nghệ Ưu Tiên</div>
+              <div class="flex flex-wrap gap-1.5">${augHtml}</div>
+            </div>
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1">Hướng Dẫn Vận Hành & Mở Khóa</div>
+              <p class="text-sm text-zinc-300 leading-relaxed bg-[#1b1d24] border border-[#2a2d37] rounded p-3">${comp.guide}</p>
+            </div>
+          `;
+          detail.appendChild(infoWrap);
+          card.appendChild(detail);
+        }
+
+        container.appendChild(card);
+      });
+    }
+
+    function renderLiveUnits() {
+      const grid = document.getElementById("live-units-grid");
+      const countLabel = document.getElementById("unit-count-label");
+      grid.innerHTML = "";
+
+      // Nếu liveUnits từ JSON rỗng (chưa chạy Actions), gom từ các đội hình + unlocks làm danh sách dự phòng
+      let sourceUnits = appData.liveUnits && appData.liveUnits.length > 0 ? appData.liveUnits : [];
+      if (sourceUnits.length === 0) {
+        const map = new Map();
+        (appData.comps || []).forEach(c => (c.units || []).forEach(u => map.set(u.name, { name: u.name, cost: u.cost, traits: [] })));
+        sourceUnits = Array.from(map.values());
+      }
+
+      const q = document.getElementById("unit-search").value.toLowerCase().trim();
+      const costF = document.getElementById("unit-cost-filter").value;
+
+      const filtered = sourceUnits.filter(u => {
+        if (costF !== "ALL" && String(u.cost) !== costF) return false;
+        if (!q) return true;
+        return u.name.toLowerCase().includes(q) || (u.traits || []).some(t => t.toLowerCase().includes(q));
+      });
+
+      countLabel.textContent = `Hiển thị ${filtered.length} tướng`;
+      filtered.forEach(u => {
+        const card = document.createElement("div");
+        card.className = "bg-[#1a1c23] border border-[#2a2d37] rounded-lg p-3 flex flex-col items-center text-center";
+        const box = document.createElement("div");
+        box.className = `w-14 h-14 rounded-md overflow-hidden bg-zinc-900 cost-border-${u.cost || 1} mb-2`;
+        box.appendChild(createSmartImg(getChampAvatarUrls(u.name, u.iconUrl), u.name, "w-full h-full object-cover"));
+        card.appendChild(box);
+
+        const title = document.createElement("div");
+        title.className = "font-bold text-sm text-white";
+        title.textContent = u.name;
+        card.appendChild(title);
+
+        const sub = document.createElement("div");
+        sub.className = "text-[11px] text-zinc-400 mt-0.5";
+        sub.textContent = (u.traits && u.traits.length) ? u.traits.join(" • ") : `${u.cost} Vàng`;
+        card.appendChild(sub);
+
+        grid.appendChild(card);
+      });
+    }
+
+    function renderEncounters() {
+      const el = document.getElementById("tab-encounters");
+      el.innerHTML = "";
+      (appData.encounters || []).forEach(enc => {
+        const card = document.createElement("div");
+        card.className = "bg-[#1a1c23] border border-[#2a2d37] rounded-lg p-4 flex flex-col justify-between gap-3";
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <h3 class="font-bold text-white text-base">${enc.title}</h3>
+              <span class="text-xs px-2 py-0.5 rounded bg-purple-950/70 border border-purple-500/30 text-purple-300 shrink-0">${enc.tag}</span>
+            </div>
+            <p class="text-sm text-zinc-400 mb-3">${enc.desc}</p>
+            <div class="text-xs bg-[#14151a] border border-[#262932] rounded p-2.5 text-zinc-300">
+              <strong class="text-cyan-400">Ưu tiên lối chơi:</strong> ${enc.priority}
+            </div>
+          </div>
+          <button onclick="jumpToComp('${enc.compId}')" class="self-start text-xs font-semibold text-cyan-400 hover:text-cyan-300">
+            Xem đội hình gợi ý →
+          </button>
+        `;
+        el.appendChild(card);
+      });
+    }
+
+    function renderUnlocks() {
+      const el = document.getElementById("tab-unlocks");
+      el.innerHTML = "";
+      (appData.unlocks || []).forEach(item => {
+        const row = document.createElement("div");
+        row.className = "bg-[#1a1c23] border border-[#2a2d37] rounded-lg p-3 flex items-center gap-3.5";
+        const box = document.createElement("div");
+        box.className = `w-11 h-11 rounded-md overflow-hidden shrink-0 cost-border-${item.cost}`;
+        box.appendChild(createSmartImg(getChampAvatarUrls(item.name), item.name, "w-full h-full object-cover"));
+        row.appendChild(box);
+
+        const info = document.createElement("div");
+        info.innerHTML = `
+          <div class="font-bold text-sm text-white">${item.name} <span class="text-xs font-normal text-zinc-400">(${item.cost} Vàng)</span></div>
+          <div class="text-xs text-zinc-300 mt-0.5">🔓 ${item.req}</div>
+        `;
+        row.appendChild(info);
+        el.appendChild(row);
+      });
+    }
+
+    function renderTraits() {
+      const el = document.getElementById("tab-traits");
+      el.innerHTML = "";
+      const traits = appData.liveTraits && appData.liveTraits.length > 0 ? appData.liveTraits : [
+        { name: "K/DA", breakpoints: "3 / 5 / 7 / 10 / 13 / 15 ★", desc: "Tính theo tổng cấp sao của các tướng K/DA trên sân." },
+        { name: "Pentakill", breakpoints: "3 / 5 / 7", desc: "Tăng SMCK & SMPT, kết liễu kẻ địch dưới 10% máu." },
+        { name: "Hyperpop", breakpoints: "2 / 3 / 4 / 5", desc: "Tích điểm Hype sau mỗi giao tranh để mở hũ thưởng và triệu hồi Teemo." },
+        { name: "Classical (Cổ Điển)", breakpoints: "2 / 4 / 6", desc: "Làm Mê Hoặc kẻ địch và khuếch đại sát thương." },
+        { name: "Beach Pop", breakpoints: "3 / 5 / 7", desc: "Đặt nhạc cụ trên sân đấu để cường hóa chỉ số đồng minh đứng cạnh." },
+        { name: "True Damage", breakpoints: "3 / 5", desc: "Chọn mặt đĩa A-Side (chuỗi thắng) hoặc B-Side (chuỗi thua) để tích Bling." }
+      ];
+      traits.forEach(t => {
+        const card = document.createElement("div");
+        card.className = "bg-[#1a1c23] border border-[#2a2d37] rounded-lg p-3.5";
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <span class="font-bold text-white text-sm">${t.name}</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-zinc-800 text-amber-300 font-mono">${t.breakpoints}</span>
+          </div>
+          <p class="text-xs text-zinc-400 leading-relaxed">${t.desc.replace(/<[^>]*>/g, "")}</p>
+        `;
+        el.appendChild(card);
+      });
+    }
+
+    function switchTab(tabId) {
+      ["comps", "units", "encounters", "unlocks", "traits"].forEach(id => {
+        document.getElementById(`tab-${id}`).classList.toggle("hidden", id !== tabId);
+        const btn = document.getElementById(`nav-${id}`);
+        btn.classList.toggle("border-cyan-400", id === tabId);
+        btn.classList.toggle("text-white", id === tabId);
+        btn.classList.toggle("border-transparent", id !== tabId);
+        btn.classList.toggle("text-zinc-400", id !== tabId);
+      });
+    }
+
+    function jumpToComp(compId) {
+      switchTab("comps");
+      expandedCompId = compId;
+      renderComps();
+    }
+
+    async function initApp() {
+      try {
+        const res = await fetch(`./meta-data.json?t=${Date.now()}`);
+        if (res.ok) {
+          appData = await res.json();
+        }
+      } catch (e) {
+        console.warn("Không đọc được meta-data.json:", e);
+      }
+
+      if (appData.meta) {
+        if (appData.meta.patch) document.getElementById("patch-label").textContent = appData.meta.patch;
+        if (appData.meta.setNumber) document.getElementById("header-set-badge").textContent = `Mùa ${appData.meta.setNumber}`;
+        if (appData.meta.lastUpdated) document.getElementById("sync-time").textContent = `Cập nhật: ${appData.meta.lastUpdated}`;
+      }
+
+      renderComps();
+      renderLiveUnits();
+      renderEncounters();
+      renderUnlocks();
+      renderTraits();
+    }
+
+    initApp();
+  </script>
+</body>
+</html>

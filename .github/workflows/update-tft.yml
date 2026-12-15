@@ -1,0 +1,32 @@
+name: Auto Update TFT Meta Data
+
+on:
+  schedule:
+    # Tự động chạy mỗi 6 tiếng một lần (0h, 6h, 12h, 18h UTC)
+    - cron: '0 */6 * * *'
+  workflow_dispatch: # Cho phép bạn bấm nút "Run workflow" thủ công bất cứ lúc nào
+
+permissions:
+  contents: write # Cấp quyền để Action tự commit file meta-data.json mới
+
+jobs:
+  update-tft-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run TFT Data Updater Script
+        run: python scripts/update_data.py
+
+      - name: Commit and push updated meta-data.json
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add meta-data.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-update TFT data & patch version" && git push)

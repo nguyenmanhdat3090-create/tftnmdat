@@ -1,944 +1,230 @@
 {
   "meta": {
-    "patch": "16.24",
-    "setNumber": 18,
-    "lastUpdated": "20:03 15/12/2026 (UTC+7)",
-    "source": "CommunityDragon + MetaTFT Curated"
+    "patch": "19.1c",
+    "setNumber": 19,
+    "lastUpdated": "15/12/2026 (UTC+7)",
+    "source": "MetaTFT Set 19 (Nhạc Hội Muôn Màu)"
   },
   "liveUnits": [
-    {
-      "apiName": "DA_Gromp18_AP",
-      "name": "Cóc Thành Tinh",
-      "cost": 2,
-      "traits": [
-        "Quái Rừng",
-        "Thích Ứng"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_gromp/tft18_gromp_square.png"
-    },
-    {
-      "apiName": "DA_Murkwolf18",
-      "name": "Sói Hắc Ám",
-      "cost": 2,
-      "traits": [
-        "Quái Rừng",
-        "Tàn Phá"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_murkwolf/tft18_murkwolf_square.png"
-    },
-    {
-      "apiName": "DA_18_Sentry",
-      "name": "Sỏi",
-      "cost": 1,
-      "traits": [
-        "Quái Rừng",
-        "Thuật Sĩ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_sentry/tft18_sentry_square.png"
-    },
-    {
-      "apiName": "DA_Cinderling18",
-      "name": "Mầm Non",
-      "cost": 1,
-      "traits": [
-        "Quái Rừng",
-        "Thợ Săn"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_cinderling/tft18_cinderling_square.png"
-    },
-    {
-      "apiName": "DA_Scuttlecrab18",
-      "name": "Cua Kỳ Cục",
-      "cost": 2,
-      "traits": [
-        "Quái Rừng",
-        "Dũng Sĩ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_scuttlecrab/tft18_scuttlecrab_square.png"
-    },
-    {
-      "apiName": "DA_Krug18",
-      "name": "Quái Đá Krug",
-      "cost": 3,
-      "traits": [
-        "Quái Rừng",
-        "Đấu Sĩ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_krug/tft18_krug_square.png"
-    },
-    {
-      "apiName": "DA_Sentinel18",
-      "name": "Người Đá",
-      "cost": 4,
-      "traits": [
-        "Quái Rừng",
-        "Tiên Phong",
-        "Thuật Sĩ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_sentinel/tft18_sentinel_square.png"
-    },
-    {
-      "apiName": "DA_Brambleback18",
-      "name": "Bụi Gai Đỏ",
-      "cost": 4,
-      "traits": [
-        "Quái Rừng",
-        "Tàn Phá"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_brambleback/tft18_brambleback_square.png"
-    },
-    {
-      "apiName": "DA_18_Xayah",
-      "name": "Xayah",
-      "cost": 1,
-      "traits": [
-        "Thần Rừng",
-        "Tiên Linh",
-        "Liên Kích"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_xayah/tft18_xayah_square.png"
-    },
-    {
-      "apiName": "DA_18_Ornn",
-      "name": "Ornn",
-      "cost": 1,
-      "traits": [
-        "Thần Rừng",
-        "Vệ Quân"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_ornn/tft18_ornn_square.png"
-    },
-    {
-      "apiName": "DA_Nidalee18_AP",
-      "name": "Nidalee",
-      "cost": 4,
-      "traits": [
-        "Nguyên Sinh",
-        "Thích Ứng"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_nidalee/tft18_nidalee_square.png"
-    },
-    {
-      "apiName": "DA_18_Hecarim",
-      "name": "Hecarim",
-      "cost": 3,
-      "traits": [
-        "Thần Rừng",
-        "Tiên Phong"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_hecarim/tft18_hecarim_square.png"
-    },
-    {
-      "apiName": "DA_18_Ezreal",
-      "name": "Ezreal",
-      "cost": 4,
-      "traits": [
-        "Thần Rừng",
-        "Đao Phủ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_ezreal/tft18_ezreal_square.png"
-    },
-    {
-      "apiName": "DA_18_Azir",
-      "name": "Azir",
-      "cost": 3,
-      "traits": [
-        "Gai Đen",
-        "Đao Phủ",
-        "Triệu Hồi"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_azir/tft18_azir_square.png"
-    },
-    {
-      "apiName": "DA_18_RekSai",
-      "name": "Rek'Sai",
-      "cost": 1,
-      "traits": [
-        "Gai Đen",
-        "Đấu Sĩ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_reksai/tft18_reksai_square.png"
-    },
-    {
-      "apiName": "DA_18_Veigar",
-      "name": "Veigar",
-      "cost": 1,
-      "traits": [
-        "Gai Đen",
-        "Tinh Nghịch",
-        "Thuật Sư"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_veigar/tft18_veigar_square.png"
-    },
-    {
-      "apiName": "DA_18_Maokai",
-      "name": "Maokai",
-      "cost": 5,
-      "traits": [
-        "Cổ Thụ",
-        "Dũng Sĩ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_maokai/tft18_maokai_square.png"
-    },
-    {
-      "apiName": "DA_18_Malphite",
-      "name": "Malphite",
-      "cost": 4,
-      "traits": [
-        "Gai Đen",
-        "Cự Thạch"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_malphite/tft18_malphite_square.png"
-    },
-    {
-      "apiName": "DA_18_Yorick",
-      "name": "Yorick",
-      "cost": 1,
-      "traits": [
-        "Hoa Linh",
-        "Dũng Sĩ",
-        "Triệu Hồi"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_yorick/tft18_yorick_square.png"
-    },
-    {
-      "apiName": "DA_18_Yunara",
-      "name": "Yunara",
-      "cost": 2,
-      "traits": [
-        "Hoa Linh",
-        "Đao Phủ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_yunara/tft18_yunara_square.png"
-    },
-    {
-      "apiName": "DA_18_Sett",
-      "name": "Sett",
-      "cost": 4,
-      "traits": [
-        "Hoa Linh",
-        "Đấu Sĩ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_sett/tft18_sett_square.png"
-    },
-    {
-      "apiName": "DA_18_Ahri",
-      "name": "Ahri",
-      "cost": 4,
-      "traits": [
-        "Hoa Linh",
-        "Thuật Sư"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_ahri/tft18_ahri_square.png"
-    },
-    {
-      "apiName": "DA_18_Ashe",
-      "name": "Ashe",
-      "cost": 5,
-      "traits": [
-        "Hoa Linh",
-        "Thợ Săn"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_ashe/tft18_ashe_square.png"
-    },
-    {
-      "apiName": "DA_18_Elise",
-      "name": "Elise",
-      "cost": 2,
-      "traits": [
-        "Tiên Hắc Ám",
-        "Tiên Phong"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_elise/tft18_elise_square.png"
-    },
-    {
-      "apiName": "DA_18_Caitlyn",
-      "name": "Caitlyn",
-      "cost": 2,
-      "traits": [
-        "Tiên Hắc Ám",
-        "Thợ Săn"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_caitlyn/tft18_caitlyn_square.png"
-    },
-    {
-      "apiName": "DA_18_Cassiopeia",
-      "name": "Cassiopeia",
-      "cost": 3,
-      "traits": [
-        "Tiên Hắc Ám",
-        "Thuật Sư"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_cassiopeia/tft18_cassiopeia_square.png"
-    },
-    {
-      "apiName": "DA_18_Morgana",
-      "name": "Morgana",
-      "cost": 4,
-      "traits": [
-        "Tiên Hắc Ám",
-        "Thuật Sĩ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_morgana/tft18_morgana_square.png"
-    },
-    {
-      "apiName": "DA_18_Rakan",
-      "name": "Rakan",
-      "cost": 1,
-      "traits": [
-        "Tiên Linh",
-        "Dũng Sĩ",
-        "Tiên Phong"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_rakan/tft18_rakan_square.png"
-    },
-    {
-      "apiName": "DA_18_Lillia",
-      "name": "Lillia",
-      "cost": 4,
-      "traits": [
-        "Tiên Linh",
-        "Vệ Quân"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_lillia/tft18_lillia_square.png"
-    },
-    {
-      "apiName": "DA_18_Kobuko",
-      "name": "Kobuko",
-      "cost": 1,
-      "traits": [
-        "Tinh Nghịch",
-        "Đấu Sĩ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_kobuko/tft18_kobuko_square.png"
-    },
-    {
-      "apiName": "DA_18_Teemo",
-      "name": "Teemo",
-      "cost": 2,
-      "traits": [
-        "Tinh Nghịch",
-        "Thuật Sĩ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_teemo/tft18_teemo_square.png"
-    },
-    {
-      "apiName": "DA_18_Rammus",
-      "name": "Rammus",
-      "cost": 3,
-      "traits": [
-        "Tinh Nghịch",
-        "Vệ Quân"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_rammus/tft18_rammus_square.png"
-    },
-    {
-      "apiName": "DA_18_GnarSmall",
-      "name": "Gnar",
-      "cost": 5,
-      "traits": [
-        "Thần Rừng",
-        "Tinh Nghịch",
-        "Đấu Sĩ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_gnar/tft18_gnar_square.png"
-    },
-    {
-      "apiName": "DA_18_Tristana",
-      "name": "Tristana",
-      "cost": 3,
-      "traits": [
-        "Tiên Linh",
-        "Tinh Nghịch",
-        "Thợ Săn"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_tristana/tft18_tristana_square.png"
-    },
-    {
-      "apiName": "DA_18_Sivir",
-      "name": "Sivir",
-      "cost": 4,
-      "traits": [
-        "Nguyên Sinh",
-        "Thợ Săn"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_sivir/tft18_sivir_square.png"
-    },
-    {
-      "apiName": "DA_Vi18",
-      "name": "Vi",
-      "cost": 3,
-      "traits": [
-        "Nguyên Sinh",
-        "Dũng Sĩ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_vi/tft18_vi_square.png"
-    },
-    {
-      "apiName": "DA_18_Akali_AD",
-      "name": "Akali",
-      "cost": 1,
-      "traits": [
-        "Hỏa Ngục",
-        "Thích Ứng",
-        "Tàn Phá"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_akali/tft18_akali_square.png"
-    },
-    {
-      "apiName": "DA_18_Varus",
-      "name": "Varus",
-      "cost": 1,
-      "traits": [
-        "Hỏa Ngục",
-        "Liên Kích"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_varus/tft18_varus_square.png"
-    },
-    {
-      "apiName": "DA_Amumu18",
-      "name": "Amumu",
-      "cost": 4,
-      "traits": [
-        "Hỏa Ngục",
-        "Dũng Sĩ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_amumu/tft18_amumu_square.png"
-    },
-    {
-      "apiName": "DA_18_Kennen",
-      "name": "Kennen",
-      "cost": 5,
-      "traits": [
-        "Hỏa Ngục",
-        "Đao Phủ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_kennen/tft18_kennen_square.png"
-    },
-    {
-      "apiName": "DA_18_Aphelios",
-      "name": "Aphelios",
-      "cost": 4,
-      "traits": [
-        "Mặt Trăng",
-        "Liên Kích"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_aphelios/tft18_aphelios_square.png"
-    },
-    {
-      "apiName": "DA_18_Diana",
-      "name": "Diana",
-      "cost": 3,
-      "traits": [
-        "Mặt Trăng",
-        "Tàn Phá",
-        "Tiên Phong"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_diana/tft18_diana_square.png"
-    },
-    {
-      "apiName": "DA_18_Alune",
-      "name": "Alune",
-      "cost": 5,
-      "traits": [
-        "Hòa Hợp",
-        "Mặt Trăng",
-        "Thuật Sư"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_alune/hud/tft18_alune_square.png"
-    },
-    {
-      "apiName": "DA_18_Leona",
-      "name": "Leona",
-      "cost": 1,
-      "traits": [
-        "Mặt Trời",
-        "Vệ Quân"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_leona/tft18_leona_square.png"
-    },
-    {
-      "apiName": "DA_18_Kayle",
-      "name": "Kayle",
-      "cost": 2,
-      "traits": [
-        "Mặt Trời",
-        "Liên Kích"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_kayle/tft18_kayle_square.png"
-    },
-    {
-      "apiName": "DA_18_Sejuani",
-      "name": "Sejuani",
-      "cost": 2,
-      "traits": [
-        "Mặt Trời",
-        "Dũng Sĩ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_sejuani/tft18_sejuani_square.png"
-    },
-    {
-      "apiName": "DA_18_KhaZix",
-      "name": "Kha'Zix",
-      "cost": 3,
-      "traits": [
-        "Khắc Tinh"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_khazix/tft18_khazix_square.png"
-    },
-    {
-      "apiName": "DA_18_Rengar",
-      "name": "Rengar",
-      "cost": 3,
-      "traits": [
-        "Khắc Tinh"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_rengar/tft18_rengar_square.png"
-    },
-    {
-      "apiName": "DA_KogMaw18_AD",
-      "name": "Kog'Maw",
-      "cost": 3,
-      "traits": [
-        "Ăn Mòn",
-        "Thích Ứng",
-        "Thuật Sĩ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_kogmaw/tft18_kogmaw_square.png"
-    },
-    {
-      "apiName": "DA_18_Zyra",
-      "name": "Zyra",
-      "cost": 4,
-      "traits": [
-        "Vườn Gai",
-        "Triệu Hồi"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_zyra/tft18_zyra_square.png"
-    },
-    {
-      "apiName": "DA_Fiddlesticks18",
-      "name": "Fiddlesticks",
-      "cost": 3,
-      "traits": [
-        "Thực Vật",
-        "Vệ Quân",
-        "Thuật Sư"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_fiddlesticks/tft18_fiddlesticks_square.png"
-    },
-    {
-      "apiName": "DA_18_Soraka",
-      "name": "Soraka",
-      "cost": 4,
-      "traits": [
-        "Thực Vật",
-        "Đao Phủ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_soraka/tft18_soraka_square.png"
-    },
-    {
-      "apiName": "DA_Taric18",
-      "name": "Taric",
-      "cost": 5,
-      "traits": [
-        "Lục Bảo",
-        "Tiên Phong"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_taric/tft18_taric_square.png"
-    },
-    {
-      "apiName": "DA_18_Ivern",
-      "name": "Ivern",
-      "cost": 5,
-      "traits": [
-        "Thụ Thần"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_ivern/hud/tft18_ivern_square.png"
-    },
-    {
-      "apiName": "DA_Lux18_Base",
-      "name": "Lux",
-      "cost": 5,
-      "traits": [
-        "Thế Thần"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_lux/tft18_lux_square.png"
-    },
-    {
-      "apiName": "DA_18_Alistar",
-      "name": "Alistar",
-      "cost": 2,
-      "traits": [
-        "Thần Rừng",
-        "Đấu Sĩ"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_alistar/tft18_alistar_square.png"
-    },
-    {
-      "apiName": "DA_Draven18",
-      "name": "Draven",
-      "cost": 5,
-      "traits": [
-        "Săn Thưởng"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_draven/tft18_draven_square.png"
-    },
-    {
-      "apiName": "DA_18_ElderDragon",
-      "name": "Rồng Ngàn Tuổi",
-      "cost": 5,
-      "traits": [
-        "Bá Chủ",
-        "Quái Rừng"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_elderdragon/hud/tft18_elderdragon_square.png"
-    },
-    {
-      "apiName": "DA_Karma18",
-      "name": "Karma",
-      "cost": 1,
-      "traits": [
-        "Hoa Linh",
-        "Thuật Sư"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_karma/tft18_karma_square.png"
-    },
-    {
-      "apiName": "DA_18_LeBlanc",
-      "name": "LeBlanc",
-      "cost": 2,
-      "traits": [
-        "Thần Rừng",
-        "Thuật Sư"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_leblanc/tft18_leblanc_square.png"
-    },
-    {
-      "apiName": "DA_18_MasterYi_AD",
-      "name": "Master Yi",
-      "cost": 3,
-      "traits": [
-        "Hoa Linh",
-        "Thích Ứng"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_masteryi/tft18_masteryi_square.png"
-    },
-    {
-      "apiName": "DA_18_Shen",
-      "name": "Shen",
-      "cost": 2,
-      "traits": [
-        "Hỏa Ngục",
-        "Vệ Quân"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_shen/tft18_shen_square.png"
-    },
-    {
-      "apiName": "DA_18_Warwick",
-      "name": "Warwick",
-      "cost": 2,
-      "traits": [
-        "Gai Đen",
-        "Tàn Phá"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_warwick/tft18_warwick_square.png"
-    },
-    {
-      "apiName": "DA_18_Camille",
-      "name": "Camille",
-      "cost": 1,
-      "traits": [
-        "Tiên Hắc Ám",
-        "Tàn Phá"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_camille/tft18_camille_square.png"
-    },
-    {
-      "apiName": "DA_Lux18_Blackthorn",
-      "name": "Lux (Gai Đen)",
-      "cost": 5,
-      "traits": [
-        "Gai Đen",
-        "Thế Thần"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_lux/tft18_lux_blackthorn_square.png"
-    },
-    {
-      "apiName": "DA_Lux18_Blossom",
-      "name": "Lux (Hoa Linh)",
-      "cost": 5,
-      "traits": [
-        "Hoa Linh",
-        "Thế Thần"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_lux/tft18_lux_blossom_square.png"
-    },
-    {
-      "apiName": "DA_18_Lux_Coven",
-      "name": "Lux (Tiên Hắc Ám)",
-      "cost": 5,
-      "traits": [
-        "Tiên Hắc Ám",
-        "Thế Thần"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_lux/tft18_lux_coven_square.png"
-    },
-    {
-      "apiName": "DA_18_Lux_Elderwood",
-      "name": "Lux (Thần Rừng)",
-      "cost": 5,
-      "traits": [
-        "Thần Rừng",
-        "Thế Thần"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_lux/tft18_lux_elderwood_square.png"
-    },
-    {
-      "apiName": "DA_18_Lux_Fae",
-      "name": "Lux (Tiên Linh)",
-      "cost": 5,
-      "traits": [
-        "Tiên Linh",
-        "Thế Thần"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_lux/tft18_lux_fae_square.png"
-    },
-    {
-      "apiName": "DA_18_Lux_Inferno",
-      "name": "Lux (Hỏa Ngục)",
-      "cost": 5,
-      "traits": [
-        "Hỏa Ngục",
-        "Thế Thần"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_lux/tft18_lux_inferno_square.png"
-    },
-    {
-      "apiName": "DA_18_Lux_Moonbeam",
-      "name": "Lux (Mặt Trăng)",
-      "cost": 5,
-      "traits": [
-        "Mặt Trăng",
-        "Thế Thần"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_lux/tft18_lux_moonbeam_square.png"
-    },
-    {
-      "apiName": "DA_18_Lux_Primal",
-      "name": "Lux (Nguyên Sinh)",
-      "cost": 5,
-      "traits": [
-        "Nguyên Sinh",
-        "Thế Thần"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_lux/tft18_lux_primal_square.png"
-    },
-    {
-      "apiName": "DA_18_Lux_Sunbeam",
-      "name": "Lux (Mặt Trời)",
-      "cost": 5,
-      "traits": [
-        "Mặt Trời",
-        "Thế Thần"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_lux/tft18_lux_sunbeam_square.png"
-    },
-    {
-      "apiName": "DA_CrimsonRaptor18",
-      "name": "Chim Mẹ",
-      "cost": 3,
-      "traits": [
-        "Quái Rừng",
-        "Triệu Hồi",
-        "Liên Kích"
-      ],
-      "iconUrl": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_raptor/tft18_crimsonraptor_teamplanner_splash.png"
-    }
+    { "name": "Jax", "cost": 1, "traits": ["EDM", "Vệ Sĩ"] },
+    { "name": "Kennen", "cost": 1, "traits": ["True Damage", "Vệ Sĩ", "Thủ Lĩnh"] },
+    { "name": "Lillia", "cost": 1, "traits": ["K/DA", "Vệ Sĩ"] },
+    { "name": "Leona", "cost": 1, "traits": ["Pentakill", "Vệ Sĩ"] },
+    { "name": "Ziggs", "cost": 1, "traits": ["Hyperpop", "Pháp Sư"] },
+    { "name": "Kobuko", "cost": 1, "traits": ["Hyperpop", "Dũng Sĩ"] },
+    { "name": "Olaf", "cost": 1, "traits": ["Pentakill", "Dũng Sĩ"] },
+    { "name": "Malzahar", "cost": 1, "traits": ["Composer", "Pháp Sư"] },
+    { "name": "Ashe", "cost": 2, "traits": ["Beach Pop", "Xạ Thuật Sư"] },
+    { "name": "Seraphine", "cost": 2, "traits": ["Indie", "K/DA", "Pháp Sư"] },
+    { "name": "Lulu", "cost": 2, "traits": ["Hyperpop", "Thiên Tài"] },
+    { "name": "Tristana", "cost": 2, "traits": ["Hyperpop", "Xạ Thuật Sư"] },
+    { "name": "Samira", "cost": 2, "traits": ["Cổ Điển", "Xạ Thuật Sư"] },
+    { "name": "Vi", "cost": 2, "traits": ["EDM", "Đồ Tể"] },
+    { "name": "K'Sante", "cost": 2, "traits": ["Heartsteel", "Vệ Sĩ"] },
+    { "name": "Bard", "cost": 2, "traits": ["Jazz", "Thiên Tài"] },
+    { "name": "Annie", "cost": 3, "traits": ["Emo", "Pháp Sư"] },
+    { "name": "Taric", "cost": 3, "traits": ["Beach Pop", "Vệ Sĩ"] },
+    { "name": "Yorick", "cost": 3, "traits": ["Pentakill", "Vệ Sĩ"] },
+    { "name": "Syndra", "cost": 3, "traits": ["Beach Pop", "Pháp Sư"] },
+    { "name": "Nasus", "cost": 3, "traits": ["Cổ Điển", "Vệ Sĩ"] },
+    { "name": "Galio", "cost": 3, "traits": ["Cổ Điển", "Thủ Lĩnh"] },
+    { "name": "Swain", "cost": 3, "traits": ["Rock", "Pháp Sư"] },
+    { "name": "Illaoi", "cost": 3, "traits": ["Illbeats", "Dũng Sĩ"] },
+    { "name": "Draven", "cost": 3, "traits": ["Illbeats", "Xạ Thuật Sư"] },
+    { "name": "Viego", "cost": 3, "traits": ["Pentakill", "Đồ Tể"] },
+    { "name": "Braum", "cost": 3, "traits": ["Heartsteel", "Vệ Sĩ"] },
+    { "name": "Amumu", "cost": 3, "traits": ["Emo", "Vệ Sĩ"] },
+    { "name": "Zac", "cost": 4, "traits": ["Beach Pop", "Dũng Sĩ"] },
+    { "name": "Jhin", "cost": 4, "traits": ["Cổ Điển", "Xạ Thuật Sư"] },
+    { "name": "Thresh", "cost": 4, "traits": ["Cổ Điển", "Vệ Sĩ"] },
+    { "name": "Kayle", "cost": 4, "traits": ["Pentakill", "Thần Tốc"] },
+    { "name": "Alistar", "cost": 4, "traits": ["Country", "Vệ Sĩ"] },
+    { "name": "Aurora", "cost": 4, "traits": ["Ionic Spark", "Pháp Sư"] },
+    { "name": "Locke", "cost": 4, "traits": ["Ionic Spark", "Tạo Hit"] },
+    { "name": "Kai'Sa", "cost": 4, "traits": ["K/DA", "Xạ Thuật Sư"] },
+    { "name": "Twisted Fate", "cost": 4, "traits": ["Tango", "Pháp Sư"] },
+    { "name": "Vladimir", "cost": 5, "traits": ["Cổ Điển", "Pháp Sư"] },
+    { "name": "Mel", "cost": 5, "traits": ["R&B", "Pháp Sư"] },
+    { "name": "Teemo", "cost": 5, "traits": ["Hype Man", "Hyperpop", "Thiên Tài"] },
+    { "name": "Mordekaiser", "cost": 5, "traits": ["Pentakill", "Vệ Sĩ"] },
+    { "name": "Pyke", "cost": 5, "traits": ["Rock", "Ngoại Đạo"] },
+    { "name": "Smeech", "cost": 7, "traits": ["Tạo Hit", "Ngoại Đạo"] },
+    { "name": "Baron Nashor", "cost": 7, "traits": ["One Monster Band", "Dũng Sĩ"] },
+    { "name": "Rakan", "cost": 7, "traits": ["Boy Band", "Biên Đạo"] },
+    { "name": "Sona", "cost": 7, "traits": ["Collab", "Producer", "Thiên Tài"] }
   ],
   "liveTraits": [
+    { "name": "K/DA", "breakpoints": "3 / 5 / 7 / 10 / 13 / 15 ★", "desc": "Tính theo tổng cấp sao các tướng K/DA trên sân. Đạt mốc Kim Cương nâng cấp toàn bộ lên 4 sao." },
+    { "name": "Pentakill", "breakpoints": "3 / 5 / 7", "desc": "Tăng SMCK & SMPT, kết liễu kẻ địch dưới 10% máu và triệu hồi quỷ trợ chiến." },
+    { "name": "Hyperpop", "breakpoints": "2 / 3 / 4 / 5", "desc": "Tích điểm Hype sau mỗi giao tranh để nhận hũ thưởng và mở khóa Teemo." },
+    { "name": "Classical (Cổ Điển)", "breakpoints": "2 / 4 / 6", "desc": "Làm Mê Hoặc kẻ địch, giảm sát thương của chúng và khuếch đại sát thương tướng Cổ Điển." },
+    { "name": "Beach Pop", "breakpoints": "3 / 5 / 7", "desc": "Đặt nhạc cụ trên sân đấu để cường hóa chỉ số cho đồng minh đứng cạnh." },
+    { "name": "True Damage", "breakpoints": "3 / 5", "desc": "Chọn mặt đĩa A-Side (chuỗi thắng) hoặc B-Side (chuỗi thua) để tích Bling đổi thưởng." },
+    { "name": "Heartsteel", "breakpoints": "1 / 3 / 5 / 7", "desc": "Cung cấp chỉ số cộng dồn và chọn 1 thành viên làm Ngôi Sao để cường hóa." },
+    { "name": "Illbeats", "breakpoints": "2 / 3 / 4", "desc": "Phân bổ điểm trên bàn DJ Mixer để tùy chỉnh chỉ số cho toàn đội." },
+    { "name": "Ionic Spark", "breakpoints": "3 / 5 / 7", "desc": "Khán giả cổ vũ và ném quà hỗ trợ sức mạnh/tài nguyên xuống sân khi giao tranh." },
+    { "name": "Rock", "breakpoints": "3 / 4 / 5 / 7", "desc": "Triệu hồi Thần Tượng Địa Ngục trợ chiến theo tổng cấp sao tướng Rock." },
+    { "name": "Jazz", "breakpoints": "2 / 3 / 4", "desc": "Tăng Máu tối đa và Sát thương với mỗi tộc/hệ không độc nhất đang kích hoạt." },
+    { "name": "EDM", "breakpoints": "2", "desc": "Cường hóa kỹ năng của Jax và Vi bắn tia năng lượng." },
+    { "name": "Vệ Sĩ (Bodyguard)", "breakpoints": "2 / 4 / 6", "desc": "Tăng Giáp & Kháng Phép cho toàn đội khi còn ít nhất 1 Vệ Sĩ sống." },
+    { "name": "Pháp Sư (Arcanist)", "breakpoints": "2 / 4 / 6", "desc": "Tăng Sức Mạnh Phép Thuật cho toàn đội và tăng mạnh cho Pháp Sư." },
+    { "name": "Xạ Thuật Sư (Trickshot)", "breakpoints": "2 / 3 / 4", "desc": "Đòn đánh và kỹ năng nảy sang mục tiêu lân cận." }
+  ],
+  "comps": [
     {
-      "name": "Thần Rừng",
-      "breakpoints": "3/5/7/9/11",
-      "desc": "Nhận các cây Thần Rừng có thể đặt được.<br><row>(@MinUnits@) 1 Cây Vỏ Đá và 1 Hoa Sinh Mệnh</row><br><row>(@MinUnits@) Cây Vỏ Đá thứ hai & các Cây Vỏ Đá được tăng @StonebarkTreeBonusHealth@ Máu</row><br><row>(@MinUnits@) và Hộ Vệ Rừng</row><br><row>(@MinUnits@) Các cây trở thành 2 sao</row><br><row>(@MinUnits@) Các cây trở thành 3 sao và khu rừng được hình thành</row>"
+      "id": "jax-seraphine",
+      "name": "Jax Seraphine Vệ Sĩ",
+      "tier": "S+",
+      "level": "Cấp 6",
+      "diff": "Dễ",
+      "avgPlace": "4.02",
+      "pickRate": "0.35",
+      "winRate": "11.2%",
+      "top4": "61.4%",
+      "traits": [
+        { "name": "4 Vệ Sĩ", "style": "gold" },
+        { "name": "3 Beach Pop", "style": "silver" },
+        { "name": "2 Hyperpop", "style": "bronze" }
+      ],
+      "units": [
+        { "name": "Jax", "cost": 1, "stars": 3, "unlock": false, "items": ["Shojin", "Titan", "Gunblade"], "row": 1, "col": 1 },
+        { "name": "Seraphine", "cost": 2, "stars": 3, "unlock": true, "items": ["Morello", "Shojin", "Void"], "row": 3, "col": 0 },
+        { "name": "Nasus", "cost": 3, "stars": 3, "unlock": true, "items": ["Warmog", "Gargoyle", "Spirit"], "row": 0, "col": 3 },
+        { "name": "Leona", "cost": 1, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 2 },
+        { "name": "Kennen", "cost": 1, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 4 },
+        { "name": "K'Sante", "cost": 2, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 5 },
+        { "name": "Lillia", "cost": 1, "stars": 2, "unlock": false, "items": [], "row": 3, "col": 1 },
+        { "name": "Vi", "cost": 2, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 1 }
+      ],
+      "augments": ["Vé Kim Cương", "Túi Anh Hùng", "Ấn Vệ Sĩ", "Huy Hiệu Blight"],
+      "guide": "Roll 4 lần trước vòng đi chợ Stage 2 để mở khóa Seraphine. Giữ 50 vàng ở Cấp 6 slow-roll Jax 3★, Seraphine 3★ và Nasus 3★."
     },
     {
-      "name": "Thế Thần",
-      "breakpoints": "1",
-      "desc": "Sở hữu một tướng Thế Thần sẽ biến mọi tướng Thế Thần khác trong cửa hàng của bạn về Tộc/Hệ của tướng Thế Thần đó.<br><br>Tộc/Hệ được chọn của tướng Thế Thần sẽ được tính gấp đôi cho các mốc thưởng Tộc/Hệ."
+      "id": "jhin-classical",
+      "name": "Jhin Cổ Điển",
+      "tier": "S",
+      "level": "Cấp 8",
+      "diff": "Khó",
+      "avgPlace": "4.11",
+      "pickRate": "0.29",
+      "winRate": "10.1%",
+      "top4": "59.2%",
+      "traits": [
+        { "name": "4 Cổ Điển", "style": "gold" },
+        { "name": "3 Vệ Sĩ", "style": "silver" },
+        { "name": "2 R&B", "style": "bronze" }
+      ],
+      "units": [
+        { "name": "Jhin", "cost": 4, "stars": 2, "unlock": false, "items": ["IE", "LW", "BlueBuff"], "row": 3, "col": 0 },
+        { "name": "Thresh", "cost": 4, "stars": 2, "unlock": true, "items": ["Warmog", "Gargoyle", "DragonClaw"], "row": 0, "col": 3 },
+        { "name": "Vladimir", "cost": 5, "stars": 2, "unlock": true, "items": ["JG", "HoJ", "Archangel"], "row": 3, "col": 6 },
+        { "name": "Samira", "cost": 2, "stars": 2, "unlock": true, "items": [], "row": 3, "col": 2 },
+        { "name": "Nasus", "cost": 3, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 2 },
+        { "name": "K'Sante", "cost": 2, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 4 },
+        { "name": "Galio", "cost": 3, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 5 },
+        { "name": "Mel", "cost": 5, "stars": 2, "unlock": false, "items": [], "row": 3, "col": 1 }
+      ],
+      "augments": ["Đầu Tư Kiên Định", "Khuyến Mãi Kinh Nghiệm", "Lò Rèn Thần Thoại", "Trái Tim Hòa Nhịp"],
+      "guide": "Cho Samira cầm đồ hộ Jhin đầu trận để tích đủ 275 giây Mê Hoặc mở khóa Thresh. Lên cấp 8 để đúng 1 tướng hàng đầu 1 vòng để mở khóa Vladimir."
     },
     {
-      "name": "Tàn Phá",
-      "breakpoints": "2/4/6",
-      "desc": "Tướng Tàn Phá nhận @Omnivamp*100@% Hút Máu Toàn Phần. Ngoài ra, tướng Tàn Phá sẽ gây thêm sát thương, tăng gấp đôi khi tấn công kẻ địch còn dưới @EnemyHealthThreshold*100@% Máu.<br><row>(@MinUnits@) @BonusDamagePercentBase*100@% Sát Thương Cộng Thêm</row><br><row>(@MinUnits@) @BonusDamagePercentBase*100@% Sát Thương Cộng Thêm</row><br><row>(@MinUnits@) @BonusDamagePercentBase*100@% Sát Thương Cộng Thêm</row>"
+      "id": "hyperpop-teemo",
+      "name": "Hyperpop Teemo Kobuko",
+      "tier": "S",
+      "level": "Cấp 5",
+      "diff": "Dễ",
+      "avgPlace": "4.18",
+      "pickRate": "0.25",
+      "winRate": "9.8%",
+      "top4": "57.5%",
+      "traits": [
+        { "name": "4 Hyperpop", "style": "gold" },
+        { "name": "3 Beach Pop", "style": "silver" },
+        { "name": "2 Thiên Tài", "style": "bronze" }
+      ],
+      "units": [
+        { "name": "Kobuko", "cost": 1, "stars": 3, "unlock": true, "items": ["Warmog", "Gargoyle", "Redemption"], "row": 0, "col": 3 },
+        { "name": "Teemo", "cost": 5, "stars": 2, "unlock": true, "items": ["BlueBuff", "JG", "Nashor"], "row": 3, "col": 6 },
+        { "name": "Ziggs", "cost": 1, "stars": 3, "unlock": false, "items": ["Shojin", "JG", "Rabadon"], "row": 3, "col": 0 },
+        { "name": "Lulu", "cost": 2, "stars": 3, "unlock": true, "items": ["Morello", "Statikk"], "row": 2, "col": 5 },
+        { "name": "Tristana", "cost": 2, "stars": 3, "unlock": true, "items": [], "row": 2, "col": 1 },
+        { "name": "Seraphine", "cost": 2, "stars": 2, "unlock": true, "items": [], "row": 3, "col": 2 },
+        { "name": "Swain", "cost": 3, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 2 },
+        { "name": "Illaoi", "cost": 3, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 4 }
+      ],
+      "augments": ["Vé Kim Cương", "Đợi Chờ Là Hạnh Phúc", "Khu Giao Dịch", "Cầu Hồi Phục"],
+      "guide": "Nâng Ziggs 2★ + lắp 1 mảnh đồ ngay 2-1 để mở khóa Kobuko. Slow-roll ở Cấp 5 nâng Ziggs 3★ & Kobuko 3★, tích đủ 900 Hype triệu hồi Teemo 5 vàng."
     },
     {
-      "name": "Săn Thưởng",
-      "breakpoints": "1",
-      "desc": "Chọn một nhiệm vụ. Draven mạnh nhất của bạn có thể hoàn thành nhiệm vụ săn thưởng để nhận phần thưởng tương ứng. Sau khi hoàn thành một nhiệm vụ săn thưởng, hãy chọn nhiệm vụ tiếp theo."
-    },
-    {
-      "name": "Mặt Trời",
-      "breakpoints": "3",
-      "desc": "<row>(@MinUnits@) Tướng của bạn nhận lá chắn bằng @ShieldRatio*100@% Máu tối đa và gây @BonusMagicDamage*100@% sát thương phép cộng thêm. Nhận thêm hiệu ứng bổ sung với mỗi tướng 3 sao độc nhất:<br><br>1: Tăng lá chắn và sát thương phép thêm @PercentIncreasePer3Star*100@% với mỗi tướng 3 sao. <br>@NumThreeStarThreshold1@: @Threshold1AttackSpeed*100@% %i:scaleAS% và @Threshold1ArmorMagicResist@ %i:scaleArmor%%i:scaleMR%<br>@NumThreeStarThreshold2@: Chuyển đổi @Threshold2TrueDamageConversion*100@% sát thương phép cộng thêm thành sát thương chuẩn.<br>@NumThreeStarThreshold3@: Mỗi @Threshold3StarUpPeriod@ giây giao tranh, 1 tướng 3 sao thăng hoa lên 4 sao.</row>"
-    },
-    {
-      "name": "Tinh Nghịch",
-      "breakpoints": "3/5/7",
-      "desc": "Nhận Lông Xù Khổng Lồ. Thả một tướng Tinh Nghịch lên LXKL để chọn làm Kỵ Sĩ.<br><row>(@MinUnits@) Kỵ Sĩ nhận được<br>@HealthIncrease*100@% %i:scaleHealth% và @AttackSpeedIncrease*100@% %i:scaleAS%</row><br><row>(@MinUnits@) @HealthIncrease*100@% %i:scaleHealth% @AttackSpeedIncrease*100@% %i:scaleAS%, và @TeamwideRatio*100@% Kỹ năng của LXKL sẽ áp dụng cho các tướng Tinh Nghịch của bạn.</row><br><row>(@MinUnits@) @HealthIncrease*100@% %i:scaleHealth% @AttackSpeedIncrease*100@% %i:scaleAS%, và @TeamwideRatio*100@% Kỹ năng của LXKL sẽ áp dụng cho các tướng Tinh Nghịch của bạn.</row>"
-    },
-    {
-      "name": "Thích Ứng",
-      "breakpoints": "2/3/4",
-      "desc": "Thiên Phú: Kỹ năng của tướng Thích Ứng sẽ thay đổi tùy theo việc Sức Mạnh Công Kích hay Sức Mạnh Phép Thuật của họ cao hơn.<br><br>Tướng Thích Ứng nhận thêm Sức Mạnh Phép Thuật hoặc Sức Mạnh Công Kích, tùy vào chỉ số nào cao hơn.<br><row>(@MinUnits@) @ADAPGain*100@% HOẶC </row><br><row>(@MinUnits@) @ADAPGain*100@% HOẶC </row><br><row>(@MinUnits@) @ADAPGain*100@% HOẶC </row>"
-    },
-    {
-      "name": "Tiên Hắc Ám",
-      "breakpoints": "3/4/5/7",
-      "desc": "Nhận Tinh Hoa khi hạ gục tướng, và nhận thêm khi thua giao tranh người chơi. <br><br>Bắt đầu từ mốc @EssenceForRitualTooltip@ Tinh Hoa, bạn có thể chọn chuyển đổi Tinh Hoa thành phần thưởng hoặc tiếp tục tích lũy. Mỗi phần thưởng yêu cầu lượng Tinh Hoa tăng dần.<br><row>(@MinUnits@) @EssencePerDeath@ Tinh Hoa mỗi mạng hạ gục, @EssencePerLoss@ Tinh Hoa mỗi lần thua</row><br><row>(@MinUnits@) @EssencePerDeath@ mỗi mạng hạ gục, @EssencePerLoss@ mỗi lần thua</row><br><row>(@MinUnits@) @EssencePerDeath@ mỗi mạng hạ gục, @EssencePerLoss@ mỗi lần thua</row><br><row>(@MinUnits@) @EssencePerDeath@ mỗi mạng hạ gục, @EssencePerLoss@ mỗi lần thua</row>"
-    },
-    {
-      "name": "Thiên Thực",
-      "breakpoints": "Độc nhất",
-      "desc": "Sau @DelaySeconds@ giây giao tranh, tướng Thiên Thực sẽ hạ gục kẻ địch có lượng Máu thấp nhất, lặp lại sau mỗi @EclipseBeamPeriod@ giây."
-    },
-    {
-      "name": "Thợ Săn",
-      "breakpoints": "2/3/4/5",
-      "desc": "Tướng Thợ Săn nhận Sức Mạnh Công Kích. Nếu tướng Thợ Săn không đổi mục tiêu trong @HunterDuration@ giây, họ nhận thêm @DamageAmp*100@% Khuếch Đại Sát Thương.<br><row>(@MinUnits@) @HunterAD*100@% %i:scaleAD%</row><br><row>(@MinUnits@) @HunterAD*100@% %i:scaleAD%</row><br><row>(@MinUnits@) @HunterAD*100@% %i:scaleAD%</row><br><row>(@MinUnits@) @HunterAD*100@% %i:scaleAD%</row>"
-    },
-    {
-      "name": "Cổ Thụ",
-      "breakpoints": "1",
-      "desc": "Mỗi khi một kẻ địch trong @UniqueTraitHexRange@ ô bị hạ gục, tướng Cổ Thụ mạnh nhất của bạn nhận @UniqueTraitHealthPerStack@ Máu tối đa vĩnh viễn.<br><br>Hiện tại: 0"
-    },
-    {
-      "name": "Cự Thạch",
-      "breakpoints": "1",
-      "desc": "Tướng Cự Thạch tăng @Resists@ Giáp và Kháng Phép với mỗi kẻ địch đang nhắm vào họ."
-    },
-    {
-      "name": "Nguyên Sinh",
-      "breakpoints": "2/4",
-      "desc": "Chọn 1 trong 4 Phước Lành Nguyên Sinh.<br><row>(@MinUnits@)</row><br><row>(@MinUnits@)</row>"
-    },
-    {
-      "name": "Thụ Thần",
-      "breakpoints": "1",
-      "desc": "Nhận @SeedsPerCast@ hạt giống khi Ivern mạnh nhất của bạn thi triển, cộng thêm @CombatStartSeeds@ mỗi giao tranh. Ivern dùng @SeedsToGrowHex@ hạt giống để nuôi lớn 1 ô trên bàn đấu của bạn, trao hiệu ứng cộng thêm cho đơn vị đứng trên ô đó. <br><br>Hạt Giống: 0 / @SeedsToGrowHex@<br><br>Hệ Sinh Thái Hiện Tại:"
-    },
-    {
-      "name": "Thuật Sĩ",
-      "breakpoints": "2/3/4/5",
-      "desc": "Đội của bạn được tăng Hồi Năng Lượng, tướng Thuật Sĩ nhận được nhiều hơn.<br><row>(@MinUnits@) @TeamManaRegen@ %i:scaleManaRegen% | @InvokerManaBonus@ %i:scaleManaRegen%</row><br><row>(@MinUnits@) @TeamManaRegen@ %i:scaleManaRegen% | @InvokerManaBonus@ %i:scaleManaRegen%</row><br><row>(@MinUnits@) @TeamManaRegen@ %i:scaleManaRegen% | @InvokerManaBonus@ %i:scaleManaRegen%</row><br><row>(@MinUnits@) @TeamManaRegen@ %i:scaleManaRegen% | @InvokerManaBonus@ %i:scaleManaRegen%</row>"
-    },
-    {
-      "name": "Liên Kích",
-      "breakpoints": "2/3/4/5",
-      "desc": "Đội của bạn nhận @TeamAS*100@% Tốc Độ Đánh. Các tướng Liên Kích nhận thêm sau mỗi đòn đánh, tối đa @MaxStacks@ cộng dồn.<br><row>(@MinUnits@) +@ASPerAttack*100@% %i:scaleAS% mỗi Đòn Đánh</row><br><row>(@MinUnits@) +@ASPerAttack*100@% %i:scaleAS% mỗi Đòn Đánh</row><br><row>(@MinUnits@) +@ASPerAttack*100@% %i:scaleAS% mỗi Đòn Đánh</row><br><row>(@MinUnits@) +@ASPerAttack*100@% %i:scaleAS% mỗi Đòn Đánh</row>"
-    },
-    {
-      "name": "Dũng Sĩ",
-      "breakpoints": "2/4/6",
-      "desc": "Đội của bạn nhận Chống Chịu. Tướng Dũng Sĩ nhận được nhiều hơn.<br><row>(@MinUnits@) @TeamDurability*100@% %i:scaleDR% hoặc @JuggernautDurability*100@% %i:scaleDR%</row><br><row>(@MinUnits@) @TeamDurability*100@% %i:scaleDR% hoặc @JuggernautDurability*100@% %i:scaleDR%</row><br><row>(@MinUnits@) @TeamDurability*100@% %i:scaleDR% hoặc @JuggernautDurability*100@% %i:scaleDR%</row>"
-    },
-    {
-      "name": "Hỏa Ngục",
-      "breakpoints": "2/3/5/7",
-      "desc": "Sát thương từ tướng Hỏa Ngục sẽ gây <TFTKeyword>Thiêu Đốt</TFTKeyword> và <TFTKeyword>Vết Thương Sâu</TFTKeyword> lên kẻ địch trong @Duration@ giây. Thiêu Đốt từ Hỏa Ngục cộng dồn với các hiệu ứng Thiêu Đốt khác.<br><row>(@MinUnits@) Thiêu Đốt @HPBurnPerSecond@%, Vết Thương Sâu @WoundPercent@%</row><br><row>(@MinUnits@) Sau giao tranh, @LuckySlotCount@ ô cửa hàng không chứa tướng Hỏa Ngục của bạn sẽ bốc cháy, hiện ra tướng cao hơn 1 bậc</row><br><row>(@MinUnits@) @LuckySlotCount@ ô cửa hàng Bốc Cháy, Thiêu Đốt @HPBurnPerSecond@%</row><br><row>(@MinUnits@) @LuckySlotCount@ ô cửa hàng Bốc Cháy, Thiêu Đốt @HPBurnPerSecond@%</row>"
-    },
-    {
-      "name": "Hòa Hợp",
-      "breakpoints": "1",
-      "desc": "Alune mạnh nhất của bạn sẽ chuyển sang một pha trăng mới sau mỗi lần thi triển. Khi mặt trăng ở pha bán nguyệt hoặc khuyết hơn, đội của bạn nhận @Durability*100@% Chống Chịu. Khi ở những pha còn lại, đội của bạn nhận @DamageAmp*100@% Khuếch Đại Sát Thương."
-    },
-    {
-      "name": "Khắc Tinh",
-      "breakpoints": "1/1/2",
-      "desc": "<row>(@MinUnits@) Chỉ kích hoạt khi triển khai 1 tướng Khắc Tinh.<br><br>Tướng Khắc Tinh thu thập điểm tham gia hạ gục, nhận 3 điểm nếu tham gia hạ gục một tướng Khắc Tinh khác.</row><br><row>(@MinUnits@) Tướng Khắc Tinh thu thập điểm tham gia hạ gục, nhận 3 điểm nếu tham gia hạ gục một tướng Khắc Tinh khác.<br><br>Tham gia hạ gục sẽ tiến hóa Kha'Zix, vĩnh viễn ban cho hắn lựa chọn tùy ý: Đao Phủ, Liên Kích, Tàn Phá hoặc Thuật Sư.<br><br>Rengar trao @RengarGold@/@RengarGold_2@/@RengarGold_3@ vàng mỗi @RengarStackReq@ lần tham gia hạ gục. Sau @RengarADStackReq@ lần tham gia hạ gục, đội của bạn nhận @RengarThresholdAD*100@% Sức Mạnh Công Kích + @RengarADPerStack*100@% %i:scaleAD% cho mỗi lần tham gia hạ gục tiếp theo.<br><br>Số Lần Kha'Zix Tham Gia Hạ Gục: 0 / 0<br>Số Lần Rengar Tham Gia Hạ Gục: 0<br>Vàng Kiếm Được: 0</row><br><row>(@MinUnits@) tướng Khắc Tinh được triển khai cùng nhau, và kỹ năng của họ sẽ trao hiệu ứng thưởng cho nhau.</row>"
-    },
-    {
-      "name": "Tiên Phong",
-      "breakpoints": "2/4/6",
-      "desc": "Khi Bắt Đầu Giao Rranh và khi xuống dưới @HealthThreshold*100@% Máu, tướng Tiên Phong nhận Lá Chắn theo Máu tối đa trong @ShieldDuration@ giây.<br><row>(@MinUnits@) @MaxHealthShield*100@% Máu tối đa</row><br><row>(@MinUnits@) @MaxHealthShield*100@% Máu tối đa</row><br><row>(@MinUnits@) @MaxHealthShield*100@% Máu tối đa. Tăng @DurabilityIncrease*100@% Chống Chịu khi có Lá Chắn.</row>"
-    },
-    {
-      "name": "Đấu Sĩ",
-      "breakpoints": "2/4/6",
-      "desc": "Đội của bạn nhận thêm @BrawlerTeamHealth@ Máu tối đa. Tướng Đấu Sĩ nhận được nhiều hơn.<br><row>(@MinUnits@) @BrawlerHealthPercent*100@% %i:scaleHealth%</row><br><row>(@MinUnits@) @BrawlerHealthPercent*100@% %i:scaleHealth%</row><br><row>(@MinUnits@) @BrawlerHealthPercent*100@% %i:scaleHealth%</row>"
-    },
-    {
-      "name": "Gai Đen",
-      "breakpoints": "2/4/6",
-      "desc": "Đồng minh trên ô Gai Đen sẽ bị hiến tế trước khi giao tranh, tăng Máu cho các tướng của bạn. <br><br>Tướng Gai Đen nhận thêm chỉ số dựa trên Vai Trò, Cấp Sao và Giá của vật tế.<br><row>(@MinUnits@) @Health@ %i:scaleHealth%</row><br><row>(@MinUnits@) @Health@ %i:scaleHealth%; Hiệu ứng cộng thêm mạnh hơn @StatMultiplier*100@%</row><br><row>(@MinUnits@) @Health@ %i:scaleHealth%; Hiệu ứng cộng thêm mạnh hơn @StatMultiplier*100@%</row>"
-    },
-    {
-      "name": "Đao Phủ",
-      "breakpoints": "2/3/4",
-      "desc": "<row>(@MinUnits@) Tướng Đao Phủ nhận được <TFTKeyword>Chuẩn Xác</TFTKeyword> và @CritChance*100@% Tỉ Lệ Chí Mạng.</row><br><row>(@MinUnits@) Ngoài ra, kẻ địch sẽ bị chảy máu, chịu thêm @BonusBleedPercent*100@% sát thương chuẩn trong @BleedDuration@ giây.</row><br><row>(@MinUnits@) Sát thương chảy máu tăng thành @BonusBleedPercent*100@%.</row>"
-    },
-    {
-      "name": "Bá Chủ",
-      "breakpoints": "1",
-      "desc": "Rồng Ngàn Tuổi chiếm 2 vị trí đội hình và tăng thêm 2 mốc vào tộc/hệ Quái Rừng."
-    },
-    {
-      "name": "Quái Rừng",
-      "breakpoints": "3/5/7/10",
-      "desc": "<row>(@MinUnits@) Sử dụng Dấu Ấn Đầu Đàn để trao Bùa Lợi độc nhất cho một tướng Quái Rừng</row><br><row>(@MinUnits@) Mỗi @OverrunCombats@ giao tranh, cửa hàng tiếp theo của bạn sẽ tràn ngập tướng Quái Rừng.</row><br><row>(@MinUnits@) Khi bắt đầu giao tranh và cứ mỗi 5 giây, tướng Quái Rừng tăng trưởng và nhận <br>@CapstoneAD*100@% %i:scaleAD% @CapstoneAP*100@% %i:scaleAP% @CapstoneAspd*100@% %i:scaleAS%<br>+@CapstoneArmor@ %i:scaleArmor% +@CapstoneMR@ %i:scaleMR% +@CapstoneHealth@ %i:scaleHealth% +@CapstoneManaRegen@ %i:scaleManaRegen%</row><br><row>(@MinUnits@) +@TeamSize@ số lượng tướng tối đa</row>"
-    },
-    {
-      "name": "Ăn Mòn",
-      "breakpoints": "1",
-      "desc": "Sát thương Ăn Mòn sẽ Cào Xé và Phân Tách kẻ địch @ShredPercent@% trong @ShredDuration@ giây.<br><br><rules>Cào Xé: giảm Kháng Phép</rules><br><rules>Phân Tách: giảm Giáp</rules>"
-    },
-    {
-      "name": "Tiên Linh",
-      "breakpoints": "2/4",
-      "desc": "Sát thương, hồi máu và tạo lá chắn của đội bạn sẽ thu hút các Pix.<br><br>Mỗi Pix sẽ tăng Sức Mạnh Công Kích và Sức Mạnh Phép Thuật cho các tướng Tiên Linh, và sau khi họ tụt xuống dưới @HealThreshold*100@% Máu, họ sẽ hồi máu với mỗi Pix.<br><row>(@MinUnits@) @ADAP@% và @Heal@% Hồi Máu.</row><br><row>(@MinUnits@) @ADAP@% và @Heal@% Hồi Máu. Sau khi thu hút 7 Pix, bạn sẽ bắt đầu thu hút Pix Hoàng Kim, những Pix Hoàng Kim này sẽ cho vàng.</row>"
-    },
-    {
-      "name": "Mặt Trăng",
-      "breakpoints": "2/3/4/5",
-      "desc": "Các tướng Mặt Trăng và đồng minh liền kề nhận Tốc Độ Đánh và Sức Mạnh Phép Thuật. Các tướng Mặt Trăng nhận thêm @LunarMultiplier*100@%.<br><row>(@MinUnits@) @AttackSpeed*100@% %i:scaleAS%, @AbilityPower*100@% %i:scaleAP%</row><br><row>(@MinUnits@) @AttackSpeed*100@% %i:scaleAS%, @AbilityPower*100@% %i:scaleAP%</row><br><row>(@MinUnits@) @AttackSpeed*100@% %i:scaleAS%, @AbilityPower*100@% %i:scaleAP%</row><br><row>(@MinUnits@) @AttackSpeed*100@% %i:scaleAS%, @AbilityPower*100@% %i:scaleAP%</row>"
-    },
-    {
-      "name": "Vệ Quân",
-      "breakpoints": "2/4/6",
-      "desc": "Đội của bạn nhận @NonDefenderDefenseGain@ Giáp và Kháng Phép. Tướng Vệ Quân nhận được nhiều hơn.<br><row>(@MinUnits@) @DefenderDefenseGain@</row><br><row>(@MinUnits@) @DefenderDefenseGain@</row><br><row>(@MinUnits@) @DefenderDefenseGain@</row>"
-    },
-    {
-      "name": "Thuật Sư",
-      "breakpoints": "2/4/6",
-      "desc": "Đội của bạn nhận @TeamwideAP*100@% Sức Mạnh Phép Thuật. Các tướng Thuật Sư nhận được nhiều hơn, và nhận thêm Sức Mạnh Phép Thuật mỗi khi một tướng Thuật Sư thi triển Kỹ Năng.<br><row>(@MinUnits@) @SpellweaverAP*100@% %i:scaleAP%, +@APPerCast*100@% %i:scaleAP% mỗi lần thi triển</row><br><row>(@MinUnits@) @SpellweaverAP*100@% %i:scaleAP%, +@APPerCast*100@% %i:scaleAP% mỗi lần thi triển</row><br><row>(@MinUnits@) @SpellweaverAP*100@% %i:scaleAP%, +@APPerCast*100@% %i:scaleAP% mỗi lần thi triển</row>"
-    },
-    {
-      "name": "Vườn Gai",
-      "breakpoints": "1",
-      "desc": "Đội của bạn nhận @BaseDurability*100@% Chống Chịu, tăng lên thành @IncreasedDurability*100@% nếu có tối thiểu @PlantNumThreshold@ cây của Zyra đang còn sống."
-    },
-    {
-      "name": "Thực Vật",
-      "breakpoints": "1/2",
-      "desc": "Các tướng Thực Vật thu hoạch kẻ địch khi tham gia hạ gục, nhận:<br><row>(@MinUnits@) @Mana@ Năng Lượng</row><br><row>(@MinUnits@), đồng thời hồi lại @PercentHeal*100@% Máu tối đa cho đồng minh có lượng Máu thấp nhất.</row>"
-    },
-    {
-      "name": "Triệu Hồi",
-      "breakpoints": "2/3",
-      "desc": "Tướng Triệu Hồi cường hóa các đơn vị triệu hồi của mình theo nhiều cách khác nhau.<br><br>Yorick: +@HealthMult*100@% Máu<br>Azir: +@AzirDamageMult*100@% Sát Thương<br>Chim Mẹ: +@DamageMult*100@% Sát Thương<br>Zyra: +@NumExtraAttacks@ Đòn Đánh Từ Cây<br><row>(@MinUnits@) Cường Hóa Đơn Vị Triệu Hồi</row><br><row>(@MinUnits@) Tăng mỗi hiệu ứng thêm 50%</row>"
-    },
-    {
-      "name": "Hoa Linh",
-      "breakpoints": "3/5/7/9/11",
-      "desc": "Sau giao tranh, các Tinh Linh của bạn được cường hóa. <br><br>Tướng Hoa Linh nhận thêm Sức Mạnh Công Kích, Sức Mạnh Phép Thuật và @BonusHealth*100@% Máu tối đa.<br><row>(@MinUnits@) Tinh Linh được nâng cấp, @ADAP*100@% %i:scaleAD%%i:scaleAP%</row><br><row>(@MinUnits@) Tinh Linh xuất hiện trong mọi cửa hàng, @ADAP*100@% %i:scaleAD%%i:scaleAP%</row><br><row>(@MinUnits@) Nhận @GoldPerCharmPurchased@ vàng sau khi mua 1 Tinh Linh, @ADAP*100@% %i:scaleAD%%i:scaleAP%</row><br><row>(@MinUnits@) Bạn có thể mua 2 Tinh Linh mỗi vòng, @ADAP*100@% %i:scaleAD%%i:scaleAP%</row><br><row>(@MinUnits@) Tinh Linh tràn đầy sức mạnh, @ADAP*100@% %i:scaleAD%%i:scaleAP%</row>"
-    },
-    {
-      "name": "Lục Bảo",
-      "breakpoints": "1",
-      "desc": "Kéo một đồng minh vào Taric mạnh nhất của bạn để ghép đôi họ, ban cho đồng minh các hiệu ứng mạnh mẽ từ Kỹ Năng của Taric."
+      "id": "kayle-smeech",
+      "name": "Kayle Smeech Pentakill",
+      "tier": "S",
+      "level": "Cấp 8",
+      "diff": "Thường",
+      "avgPlace": "4.22",
+      "pickRate": "0.22",
+      "winRate": "9.4%",
+      "top4": "56.8%",
+      "traits": [
+        { "name": "4 Pentakill", "style": "gold" },
+        { "name": "2 Đồ Tể", "style": "silver" },
+        { "name": "2 Vệ Sĩ", "style": "bronze" }
+      ],
+      "units": [
+        { "name": "Kayle", "cost": 4, "stars": 2, "unlock": true, "items": ["Guinsoo", "JG", "Gunblade"], "row": 3, "col": 0 },
+        { "name": "Smeech", "cost": 7, "stars": 2, "unlock": true, "items": ["BT", "Titan", "IE"], "row": 1, "col": 5 },
+        { "name": "Yorick", "cost": 3, "stars": 2, "unlock": false, "items": ["Warmog", "Spirit", "Gargoyle"], "row": 0, "col": 3 },
+        { "name": "Mordekaiser", "cost": 5, "stars": 2, "unlock": true, "items": ["Warmog", "DragonClaw"], "row": 0, "col": 4 },
+        { "name": "Olaf", "cost": 1, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 2 },
+        { "name": "Swain", "cost": 3, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 5 },
+        { "name": "Galio", "cost": 3, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 1 },
+        { "name": "Mel", "cost": 5, "stars": 2, "unlock": false, "items": [], "row": 3, "col": 1 }
+      ],
+      "augments": ["Nhạc Hội Pentakill", "Vương Miện Chiến Thuật", "Lên Cấp Vượt Trội", "Cắm Rễ Phân Tán"],
+      "guide": "Kích 4 Pentakill ở Cấp 7 để mở khóa Kayle. Lên cấp 9 kích cùng lúc 8-9 tộc/hệ không độc nhất để mở khóa siêu chủ lực 7 vàng Smeech."
     }
   ],
-  "comps": [],
-  "encounters": [],
-  "unlocks": []
+  "encounters": [
+    {
+      "title": "Kỳ Ngộ Tướng 7 Vàng (Sona / Rakan / Smeech)",
+      "tag": "Siêu Lõi / Kinh Tế",
+      "desc": "Nhận thêm kinh nghiệm hoặc vàng mỗi vòng, tạo điều kiện lên Cấp 9-10 mở khóa các siêu sao 7 vàng.",
+      "priority": "Đánh chuỗi thắng giữ máu đầu trận, không roll sâu ở cấp 6-7 mà đẩy thẳng lên cấp 9.",
+      "compId": "kayle-smeech"
+    },
+    {
+      "title": "Kỳ Ngộ Cửa Hàng Tái Tạo (Free Rerolls)",
+      "tag": "Reroll 1-2 Vàng",
+      "desc": "Tặng lượt làm mới cửa hàng miễn phí đầu mỗi giai đoạn hoặc giảm giá lượt roll.",
+      "priority": "Chốt ngay các bài Reroll Cấp 5 hoặc Cấp 6 để dát vàng 3 sao sớm lăn cầu tuyết.",
+      "compId": "jax-seraphine"
+    },
+    {
+      "title": "Kỳ Ngộ Mảnh Trang Bị / Lò Rèn",
+      "tag": "Trang Bị Chuẩn",
+      "desc": "Cung cấp thêm đe rèn mảnh trang bị hoặc trang bị hoàn chỉnh từ sớm.",
+      "priority": "Dễ dàng kích hoạt các tướng mở khóa yêu cầu lắp đủ 2-3 trang bị (Samira, Ashe, Jinx) ngay Stage 2.",
+      "compId": "jhin-classical"
+    },
+    {
+      "title": "Kỳ Ngộ Sân Khấu Hyperpop / Beach Pop",
+      "tag": "Tộc Hệ Âm Nhạc",
+      "desc": "Tăng tốc độ tích điểm Hype hoặc thêm ô nhạc cụ cường hóa trên bàn cờ.",
+      "priority": "Ép Ziggs 2★ + 1 mảnh đồ ở 2-1 để mở khóa Kobuko sớm và hướng tới Teemo 5 vàng.",
+      "compId": "hyperpop-teemo"
+    }
+  ],
+  "unlocks": [
+    { "name": "Kobuko", "cost": 1, "req": "Nâng Ziggs 2★ và lắp cho Ziggs 1 mảnh trang bị." },
+    { "name": "Seraphine", "cost": 2, "req": "Roll (làm mới cửa hàng) 4 lần trước vòng đi chợ Stage 2." },
+    { "name": "Samira", "cost": 2, "req": "Cho một tướng Classical, Renegade hoặc Trickshot cầm 2 trang bị." },
+    { "name": "Lulu", "cost": 2, "req": "Kích hoạt Hyperpop và để tướng Hyperpop tung chiêu tổng cộng 10 lần." },
+    { "name": "Tristana", "cost": 2, "req": "Kích hoạt Hyperpop và đạt 5 mạng hạ gục." },
+    { "name": "Thresh", "cost": 4, "req": "Kẻ địch bị hiệu ứng Mê Hoặc (Captivate) của Classical tổng cộng 275 giây." },
+    { "name": "Kayle", "cost": 4, "req": "Đạt Cấp 7 + đưa lên sân 4 tướng Pentakill hoặc Swiftstriker khác nhau." },
+    { "name": "Vladimir", "cost": 5, "req": "Đạt Cấp 8 + chỉ đặt duy nhất 1 tướng ở 2 hàng đầu bàn cờ khi giao tranh." },
+    { "name": "Teemo", "cost": 5, "req": "Tích lũy đủ 900 điểm Hype của tộc Hyperpop." },
+    { "name": "Mordekaiser", "cost": 5, "req": "Đạt tổng 9-10 cấp sao của tộc Pentakill." },
+    { "name": "Smeech", "cost": 7, "req": "Đạt Cấp 9 + kích hoạt cùng lúc 8 đến 9 tộc/hệ không độc nhất trên bàn cờ." }
+  ]
 }

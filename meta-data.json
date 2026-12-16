@@ -2,73 +2,459 @@
   "meta": {
     "patch": "19.1c",
     "setNumber": 19,
-    "lastUpdated": "15/12/2026 (UTC+7)",
+    "lastUpdated": "15:25 16/12/2026 (UTC+7)",
     "source": "MetaTFT Set 19 (Nhạc Hội Muôn Màu)"
   },
   "liveUnits": [
-    { "name": "Jax", "cost": 1, "traits": ["EDM", "Vệ Sĩ"] },
-    { "name": "Kennen", "cost": 1, "traits": ["True Damage", "Vệ Sĩ", "Thủ Lĩnh"] },
-    { "name": "Lillia", "cost": 1, "traits": ["K/DA", "Vệ Sĩ"] },
-    { "name": "Leona", "cost": 1, "traits": ["Pentakill", "Vệ Sĩ"] },
-    { "name": "Ziggs", "cost": 1, "traits": ["Hyperpop", "Pháp Sư"] },
-    { "name": "Kobuko", "cost": 1, "traits": ["Hyperpop", "Dũng Sĩ"] },
-    { "name": "Olaf", "cost": 1, "traits": ["Pentakill", "Dũng Sĩ"] },
-    { "name": "Malzahar", "cost": 1, "traits": ["Composer", "Pháp Sư"] },
-    { "name": "Ashe", "cost": 2, "traits": ["Beach Pop", "Xạ Thuật Sư"] },
-    { "name": "Seraphine", "cost": 2, "traits": ["Indie", "K/DA", "Pháp Sư"] },
-    { "name": "Lulu", "cost": 2, "traits": ["Hyperpop", "Thiên Tài"] },
-    { "name": "Tristana", "cost": 2, "traits": ["Hyperpop", "Xạ Thuật Sư"] },
-    { "name": "Samira", "cost": 2, "traits": ["Cổ Điển", "Xạ Thuật Sư"] },
-    { "name": "Vi", "cost": 2, "traits": ["EDM", "Đồ Tể"] },
-    { "name": "K'Sante", "cost": 2, "traits": ["Heartsteel", "Vệ Sĩ"] },
-    { "name": "Bard", "cost": 2, "traits": ["Jazz", "Thiên Tài"] },
-    { "name": "Annie", "cost": 3, "traits": ["Emo", "Pháp Sư"] },
-    { "name": "Taric", "cost": 3, "traits": ["Beach Pop", "Vệ Sĩ"] },
-    { "name": "Yorick", "cost": 3, "traits": ["Pentakill", "Vệ Sĩ"] },
-    { "name": "Syndra", "cost": 3, "traits": ["Beach Pop", "Pháp Sư"] },
-    { "name": "Nasus", "cost": 3, "traits": ["Cổ Điển", "Vệ Sĩ"] },
-    { "name": "Galio", "cost": 3, "traits": ["Cổ Điển", "Thủ Lĩnh"] },
-    { "name": "Swain", "cost": 3, "traits": ["Rock", "Pháp Sư"] },
-    { "name": "Illaoi", "cost": 3, "traits": ["Illbeats", "Dũng Sĩ"] },
-    { "name": "Draven", "cost": 3, "traits": ["Illbeats", "Xạ Thuật Sư"] },
-    { "name": "Viego", "cost": 3, "traits": ["Pentakill", "Đồ Tể"] },
-    { "name": "Braum", "cost": 3, "traits": ["Heartsteel", "Vệ Sĩ"] },
-    { "name": "Amumu", "cost": 3, "traits": ["Emo", "Vệ Sĩ"] },
-    { "name": "Zac", "cost": 4, "traits": ["Beach Pop", "Dũng Sĩ"] },
-    { "name": "Jhin", "cost": 4, "traits": ["Cổ Điển", "Xạ Thuật Sư"] },
-    { "name": "Thresh", "cost": 4, "traits": ["Cổ Điển", "Vệ Sĩ"] },
-    { "name": "Kayle", "cost": 4, "traits": ["Pentakill", "Thần Tốc"] },
-    { "name": "Alistar", "cost": 4, "traits": ["Country", "Vệ Sĩ"] },
-    { "name": "Aurora", "cost": 4, "traits": ["Ionic Spark", "Pháp Sư"] },
-    { "name": "Locke", "cost": 4, "traits": ["Ionic Spark", "Tạo Hit"] },
-    { "name": "Kai'Sa", "cost": 4, "traits": ["K/DA", "Xạ Thuật Sư"] },
-    { "name": "Twisted Fate", "cost": 4, "traits": ["Tango", "Pháp Sư"] },
-    { "name": "Vladimir", "cost": 5, "traits": ["Cổ Điển", "Pháp Sư"] },
-    { "name": "Mel", "cost": 5, "traits": ["R&B", "Pháp Sư"] },
-    { "name": "Teemo", "cost": 5, "traits": ["Hype Man", "Hyperpop", "Thiên Tài"] },
-    { "name": "Mordekaiser", "cost": 5, "traits": ["Pentakill", "Vệ Sĩ"] },
-    { "name": "Pyke", "cost": 5, "traits": ["Rock", "Ngoại Đạo"] },
-    { "name": "Smeech", "cost": 7, "traits": ["Tạo Hit", "Ngoại Đạo"] },
-    { "name": "Baron Nashor", "cost": 7, "traits": ["One Monster Band", "Dũng Sĩ"] },
-    { "name": "Rakan", "cost": 7, "traits": ["Boy Band", "Biên Đạo"] },
-    { "name": "Sona", "cost": 7, "traits": ["Collab", "Producer", "Thiên Tài"] }
+    {
+      "name": "Jax",
+      "cost": 1,
+      "traits": [
+        "EDM",
+        "Vệ Sĩ"
+      ]
+    },
+    {
+      "name": "Kennen",
+      "cost": 1,
+      "traits": [
+        "True Damage",
+        "Vệ Sĩ",
+        "Thủ Lĩnh"
+      ]
+    },
+    {
+      "name": "Lillia",
+      "cost": 1,
+      "traits": [
+        "K/DA",
+        "Vệ Sĩ"
+      ]
+    },
+    {
+      "name": "Leona",
+      "cost": 1,
+      "traits": [
+        "Pentakill",
+        "Vệ Sĩ"
+      ]
+    },
+    {
+      "name": "Ziggs",
+      "cost": 1,
+      "traits": [
+        "Hyperpop",
+        "Pháp Sư"
+      ]
+    },
+    {
+      "name": "Kobuko",
+      "cost": 1,
+      "traits": [
+        "Hyperpop",
+        "Dũng Sĩ"
+      ]
+    },
+    {
+      "name": "Olaf",
+      "cost": 1,
+      "traits": [
+        "Pentakill",
+        "Dũng Sĩ"
+      ]
+    },
+    {
+      "name": "Malzahar",
+      "cost": 1,
+      "traits": [
+        "Composer",
+        "Pháp Sư"
+      ]
+    },
+    {
+      "name": "Ashe",
+      "cost": 2,
+      "traits": [
+        "Beach Pop",
+        "Xạ Thuật Sư"
+      ]
+    },
+    {
+      "name": "Seraphine",
+      "cost": 2,
+      "traits": [
+        "Indie",
+        "K/DA",
+        "Pháp Sư"
+      ]
+    },
+    {
+      "name": "Lulu",
+      "cost": 2,
+      "traits": [
+        "Hyperpop",
+        "Thiên Tài"
+      ]
+    },
+    {
+      "name": "Tristana",
+      "cost": 2,
+      "traits": [
+        "Hyperpop",
+        "Xạ Thuật Sư"
+      ]
+    },
+    {
+      "name": "Samira",
+      "cost": 2,
+      "traits": [
+        "Cổ Điển",
+        "Xạ Thuật Sư"
+      ]
+    },
+    {
+      "name": "Vi",
+      "cost": 2,
+      "traits": [
+        "EDM",
+        "Đồ Tể"
+      ]
+    },
+    {
+      "name": "K'Sante",
+      "cost": 2,
+      "traits": [
+        "Heartsteel",
+        "Vệ Sĩ"
+      ]
+    },
+    {
+      "name": "Bard",
+      "cost": 2,
+      "traits": [
+        "Jazz",
+        "Thiên Tài"
+      ]
+    },
+    {
+      "name": "Annie",
+      "cost": 3,
+      "traits": [
+        "Emo",
+        "Pháp Sư"
+      ]
+    },
+    {
+      "name": "Taric",
+      "cost": 3,
+      "traits": [
+        "Beach Pop",
+        "Vệ Sĩ"
+      ]
+    },
+    {
+      "name": "Yorick",
+      "cost": 3,
+      "traits": [
+        "Pentakill",
+        "Vệ Sĩ"
+      ]
+    },
+    {
+      "name": "Syndra",
+      "cost": 3,
+      "traits": [
+        "Beach Pop",
+        "Pháp Sư"
+      ]
+    },
+    {
+      "name": "Nasus",
+      "cost": 3,
+      "traits": [
+        "Cổ Điển",
+        "Vệ Sĩ"
+      ]
+    },
+    {
+      "name": "Galio",
+      "cost": 3,
+      "traits": [
+        "Cổ Điển",
+        "Thủ Lĩnh"
+      ]
+    },
+    {
+      "name": "Swain",
+      "cost": 3,
+      "traits": [
+        "Rock",
+        "Pháp Sư"
+      ]
+    },
+    {
+      "name": "Illaoi",
+      "cost": 3,
+      "traits": [
+        "Illbeats",
+        "Dũng Sĩ"
+      ]
+    },
+    {
+      "name": "Draven",
+      "cost": 3,
+      "traits": [
+        "Illbeats",
+        "Xạ Thuật Sư"
+      ]
+    },
+    {
+      "name": "Viego",
+      "cost": 3,
+      "traits": [
+        "Pentakill",
+        "Đồ Tể"
+      ]
+    },
+    {
+      "name": "Braum",
+      "cost": 3,
+      "traits": [
+        "Heartsteel",
+        "Vệ Sĩ"
+      ]
+    },
+    {
+      "name": "Amumu",
+      "cost": 3,
+      "traits": [
+        "Emo",
+        "Vệ Sĩ"
+      ]
+    },
+    {
+      "name": "Zac",
+      "cost": 4,
+      "traits": [
+        "Beach Pop",
+        "Dũng Sĩ"
+      ]
+    },
+    {
+      "name": "Jhin",
+      "cost": 4,
+      "traits": [
+        "Cổ Điển",
+        "Xạ Thuật Sư"
+      ]
+    },
+    {
+      "name": "Thresh",
+      "cost": 4,
+      "traits": [
+        "Cổ Điển",
+        "Vệ Sĩ"
+      ]
+    },
+    {
+      "name": "Kayle",
+      "cost": 4,
+      "traits": [
+        "Pentakill",
+        "Thần Tốc"
+      ]
+    },
+    {
+      "name": "Alistar",
+      "cost": 4,
+      "traits": [
+        "Country",
+        "Vệ Sĩ"
+      ]
+    },
+    {
+      "name": "Aurora",
+      "cost": 4,
+      "traits": [
+        "Ionic Spark",
+        "Pháp Sư"
+      ]
+    },
+    {
+      "name": "Locke",
+      "cost": 4,
+      "traits": [
+        "Ionic Spark",
+        "Tạo Hit"
+      ]
+    },
+    {
+      "name": "Kai'Sa",
+      "cost": 4,
+      "traits": [
+        "K/DA",
+        "Xạ Thuật Sư"
+      ]
+    },
+    {
+      "name": "Twisted Fate",
+      "cost": 4,
+      "traits": [
+        "Tango",
+        "Pháp Sư"
+      ]
+    },
+    {
+      "name": "Vladimir",
+      "cost": 5,
+      "traits": [
+        "Cổ Điển",
+        "Pháp Sư"
+      ]
+    },
+    {
+      "name": "Mel",
+      "cost": 5,
+      "traits": [
+        "R&B",
+        "Pháp Sư"
+      ]
+    },
+    {
+      "name": "Teemo",
+      "cost": 5,
+      "traits": [
+        "Hype Man",
+        "Hyperpop",
+        "Thiên Tài"
+      ]
+    },
+    {
+      "name": "Mordekaiser",
+      "cost": 5,
+      "traits": [
+        "Pentakill",
+        "Vệ Sĩ"
+      ]
+    },
+    {
+      "name": "Pyke",
+      "cost": 5,
+      "traits": [
+        "Rock",
+        "Ngoại Đạo"
+      ]
+    },
+    {
+      "name": "Smeech",
+      "cost": 7,
+      "traits": [
+        "Tạo Hit",
+        "Ngoại Đạo"
+      ]
+    },
+    {
+      "name": "Baron Nashor",
+      "cost": 7,
+      "traits": [
+        "One Monster Band",
+        "Dũng Sĩ"
+      ]
+    },
+    {
+      "name": "Rakan",
+      "cost": 7,
+      "traits": [
+        "Boy Band",
+        "Biên Đạo"
+      ]
+    },
+    {
+      "name": "Sona",
+      "cost": 7,
+      "traits": [
+        "Collab",
+        "Producer",
+        "Thiên Tài"
+      ]
+    }
   ],
   "liveTraits": [
-    { "name": "K/DA", "breakpoints": "3 / 5 / 7 / 10 / 13 / 15 ★", "desc": "Tính theo tổng cấp sao các tướng K/DA trên sân. Đạt mốc Kim Cương nâng cấp toàn bộ lên 4 sao." },
-    { "name": "Pentakill", "breakpoints": "3 / 5 / 7", "desc": "Tăng SMCK & SMPT, kết liễu kẻ địch dưới 10% máu và triệu hồi quỷ trợ chiến." },
-    { "name": "Hyperpop", "breakpoints": "2 / 3 / 4 / 5", "desc": "Tích điểm Hype sau mỗi giao tranh để nhận hũ thưởng và mở khóa Teemo." },
-    { "name": "Classical (Cổ Điển)", "breakpoints": "2 / 4 / 6", "desc": "Làm Mê Hoặc kẻ địch, giảm sát thương của chúng và khuếch đại sát thương tướng Cổ Điển." },
-    { "name": "Beach Pop", "breakpoints": "3 / 5 / 7", "desc": "Đặt nhạc cụ trên sân đấu để cường hóa chỉ số cho đồng minh đứng cạnh." },
-    { "name": "True Damage", "breakpoints": "3 / 5", "desc": "Chọn mặt đĩa A-Side (chuỗi thắng) hoặc B-Side (chuỗi thua) để tích Bling đổi thưởng." },
-    { "name": "Heartsteel", "breakpoints": "1 / 3 / 5 / 7", "desc": "Cung cấp chỉ số cộng dồn và chọn 1 thành viên làm Ngôi Sao để cường hóa." },
-    { "name": "Illbeats", "breakpoints": "2 / 3 / 4", "desc": "Phân bổ điểm trên bàn DJ Mixer để tùy chỉnh chỉ số cho toàn đội." },
-    { "name": "Ionic Spark", "breakpoints": "3 / 5 / 7", "desc": "Khán giả cổ vũ và ném quà hỗ trợ sức mạnh/tài nguyên xuống sân khi giao tranh." },
-    { "name": "Rock", "breakpoints": "3 / 4 / 5 / 7", "desc": "Triệu hồi Thần Tượng Địa Ngục trợ chiến theo tổng cấp sao tướng Rock." },
-    { "name": "Jazz", "breakpoints": "2 / 3 / 4", "desc": "Tăng Máu tối đa và Sát thương với mỗi tộc/hệ không độc nhất đang kích hoạt." },
-    { "name": "EDM", "breakpoints": "2", "desc": "Cường hóa kỹ năng của Jax và Vi bắn tia năng lượng." },
-    { "name": "Vệ Sĩ (Bodyguard)", "breakpoints": "2 / 4 / 6", "desc": "Tăng Giáp & Kháng Phép cho toàn đội khi còn ít nhất 1 Vệ Sĩ sống." },
-    { "name": "Pháp Sư (Arcanist)", "breakpoints": "2 / 4 / 6", "desc": "Tăng Sức Mạnh Phép Thuật cho toàn đội và tăng mạnh cho Pháp Sư." },
-    { "name": "Xạ Thuật Sư (Trickshot)", "breakpoints": "2 / 3 / 4", "desc": "Đòn đánh và kỹ năng nảy sang mục tiêu lân cận." }
+    {
+      "name": "K/DA",
+      "breakpoints": "3 / 5 / 7 / 10 / 13 / 15 ★",
+      "desc": "Tính theo tổng cấp sao các tướng K/DA trên sân. Đạt mốc Kim Cương nâng cấp toàn bộ lên 4 sao."
+    },
+    {
+      "name": "Pentakill",
+      "breakpoints": "3 / 5 / 7",
+      "desc": "Tăng SMCK & SMPT, kết liễu kẻ địch dưới 10% máu và triệu hồi quỷ trợ chiến."
+    },
+    {
+      "name": "Hyperpop",
+      "breakpoints": "2 / 3 / 4 / 5",
+      "desc": "Tích điểm Hype sau mỗi giao tranh để nhận hũ thưởng và mở khóa Teemo."
+    },
+    {
+      "name": "Classical (Cổ Điển)",
+      "breakpoints": "2 / 4 / 6",
+      "desc": "Làm Mê Hoặc kẻ địch, giảm sát thương của chúng và khuếch đại sát thương tướng Cổ Điển."
+    },
+    {
+      "name": "Beach Pop",
+      "breakpoints": "3 / 5 / 7",
+      "desc": "Đặt nhạc cụ trên sân đấu để cường hóa chỉ số cho đồng minh đứng cạnh."
+    },
+    {
+      "name": "True Damage",
+      "breakpoints": "3 / 5",
+      "desc": "Chọn mặt đĩa A-Side (chuỗi thắng) hoặc B-Side (chuỗi thua) để tích Bling đổi thưởng."
+    },
+    {
+      "name": "Heartsteel",
+      "breakpoints": "1 / 3 / 5 / 7",
+      "desc": "Cung cấp chỉ số cộng dồn và chọn 1 thành viên làm Ngôi Sao để cường hóa."
+    },
+    {
+      "name": "Illbeats",
+      "breakpoints": "2 / 3 / 4",
+      "desc": "Phân bổ điểm trên bàn DJ Mixer để tùy chỉnh chỉ số cho toàn đội."
+    },
+    {
+      "name": "Ionic Spark",
+      "breakpoints": "3 / 5 / 7",
+      "desc": "Khán giả cổ vũ và ném quà hỗ trợ sức mạnh/tài nguyên xuống sân khi giao tranh."
+    },
+    {
+      "name": "Rock",
+      "breakpoints": "3 / 4 / 5 / 7",
+      "desc": "Triệu hồi Thần Tượng Địa Ngục trợ chiến theo tổng cấp sao tướng Rock."
+    },
+    {
+      "name": "Jazz",
+      "breakpoints": "2 / 3 / 4",
+      "desc": "Tăng Máu tối đa và Sát thương với mỗi tộc/hệ không độc nhất đang kích hoạt."
+    },
+    {
+      "name": "EDM",
+      "breakpoints": "2",
+      "desc": "Cường hóa kỹ năng của Jax và Vi bắn tia năng lượng."
+    },
+    {
+      "name": "Vệ Sĩ (Bodyguard)",
+      "breakpoints": "2 / 4 / 6",
+      "desc": "Tăng Giáp & Kháng Phép cho toàn đội khi còn ít nhất 1 Vệ Sĩ sống."
+    },
+    {
+      "name": "Pháp Sư (Arcanist)",
+      "breakpoints": "2 / 4 / 6",
+      "desc": "Tăng Sức Mạnh Phép Thuật cho toàn đội và tăng mạnh cho Pháp Sư."
+    },
+    {
+      "name": "Xạ Thuật Sư (Trickshot)",
+      "breakpoints": "2 / 3 / 4",
+      "desc": "Đòn đánh và kỹ năng nảy sang mục tiêu lân cận."
+    }
   ],
   "comps": [
     {
@@ -82,21 +468,111 @@
       "winRate": "11.2%",
       "top4": "61.4%",
       "traits": [
-        { "name": "4 Vệ Sĩ", "style": "gold" },
-        { "name": "3 Beach Pop", "style": "silver" },
-        { "name": "2 Hyperpop", "style": "bronze" }
+        {
+          "name": "4 Vệ Sĩ",
+          "style": "gold"
+        },
+        {
+          "name": "3 Beach Pop",
+          "style": "silver"
+        },
+        {
+          "name": "2 Hyperpop",
+          "style": "bronze"
+        }
       ],
       "units": [
-        { "name": "Jax", "cost": 1, "stars": 3, "unlock": false, "items": ["Shojin", "Titan", "Gunblade"], "row": 1, "col": 1 },
-        { "name": "Seraphine", "cost": 2, "stars": 3, "unlock": true, "items": ["Morello", "Shojin", "Void"], "row": 3, "col": 0 },
-        { "name": "Nasus", "cost": 3, "stars": 3, "unlock": true, "items": ["Warmog", "Gargoyle", "Spirit"], "row": 0, "col": 3 },
-        { "name": "Leona", "cost": 1, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 2 },
-        { "name": "Kennen", "cost": 1, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 4 },
-        { "name": "K'Sante", "cost": 2, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 5 },
-        { "name": "Lillia", "cost": 1, "stars": 2, "unlock": false, "items": [], "row": 3, "col": 1 },
-        { "name": "Vi", "cost": 2, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 1 }
+        {
+          "name": "Jax",
+          "cost": 1,
+          "stars": 3,
+          "unlock": false,
+          "items": [
+            "Shojin",
+            "Titan",
+            "Gunblade"
+          ],
+          "row": 1,
+          "col": 1
+        },
+        {
+          "name": "Seraphine",
+          "cost": 2,
+          "stars": 3,
+          "unlock": true,
+          "items": [
+            "Morello",
+            "Shojin",
+            "Void"
+          ],
+          "row": 3,
+          "col": 0
+        },
+        {
+          "name": "Nasus",
+          "cost": 3,
+          "stars": 3,
+          "unlock": true,
+          "items": [
+            "Warmog",
+            "Gargoyle",
+            "Spirit"
+          ],
+          "row": 0,
+          "col": 3
+        },
+        {
+          "name": "Leona",
+          "cost": 1,
+          "stars": 2,
+          "unlock": false,
+          "items": [],
+          "row": 0,
+          "col": 2
+        },
+        {
+          "name": "Kennen",
+          "cost": 1,
+          "stars": 2,
+          "unlock": false,
+          "items": [],
+          "row": 0,
+          "col": 4
+        },
+        {
+          "name": "K'Sante",
+          "cost": 2,
+          "stars": 2,
+          "unlock": false,
+          "items": [],
+          "row": 0,
+          "col": 5
+        },
+        {
+          "name": "Lillia",
+          "cost": 1,
+          "stars": 2,
+          "unlock": false,
+          "items": [],
+          "row": 3,
+          "col": 1
+        },
+        {
+          "name": "Vi",
+          "cost": 2,
+          "stars": 2,
+          "unlock": false,
+          "items": [],
+          "row": 0,
+          "col": 1
+        }
       ],
-      "augments": ["Vé Kim Cương", "Túi Anh Hùng", "Ấn Vệ Sĩ", "Huy Hiệu Blight"],
+      "augments": [
+        "Vé Kim Cương",
+        "Túi Anh Hùng",
+        "Ấn Vệ Sĩ",
+        "Huy Hiệu Blight"
+      ],
       "guide": "Roll 4 lần trước vòng đi chợ Stage 2 để mở khóa Seraphine. Giữ 50 vàng ở Cấp 6 slow-roll Jax 3★, Seraphine 3★ và Nasus 3★."
     },
     {
@@ -110,21 +586,111 @@
       "winRate": "10.1%",
       "top4": "59.2%",
       "traits": [
-        { "name": "4 Cổ Điển", "style": "gold" },
-        { "name": "3 Vệ Sĩ", "style": "silver" },
-        { "name": "2 R&B", "style": "bronze" }
+        {
+          "name": "4 Cổ Điển",
+          "style": "gold"
+        },
+        {
+          "name": "3 Vệ Sĩ",
+          "style": "silver"
+        },
+        {
+          "name": "2 R&B",
+          "style": "bronze"
+        }
       ],
       "units": [
-        { "name": "Jhin", "cost": 4, "stars": 2, "unlock": false, "items": ["IE", "LW", "BlueBuff"], "row": 3, "col": 0 },
-        { "name": "Thresh", "cost": 4, "stars": 2, "unlock": true, "items": ["Warmog", "Gargoyle", "DragonClaw"], "row": 0, "col": 3 },
-        { "name": "Vladimir", "cost": 5, "stars": 2, "unlock": true, "items": ["JG", "HoJ", "Archangel"], "row": 3, "col": 6 },
-        { "name": "Samira", "cost": 2, "stars": 2, "unlock": true, "items": [], "row": 3, "col": 2 },
-        { "name": "Nasus", "cost": 3, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 2 },
-        { "name": "K'Sante", "cost": 2, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 4 },
-        { "name": "Galio", "cost": 3, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 5 },
-        { "name": "Mel", "cost": 5, "stars": 2, "unlock": false, "items": [], "row": 3, "col": 1 }
+        {
+          "name": "Jhin",
+          "cost": 4,
+          "stars": 2,
+          "unlock": false,
+          "items": [
+            "IE",
+            "LW",
+            "BlueBuff"
+          ],
+          "row": 3,
+          "col": 0
+        },
+        {
+          "name": "Thresh",
+          "cost": 4,
+          "stars": 2,
+          "unlock": true,
+          "items": [
+            "Warmog",
+            "Gargoyle",
+            "DragonClaw"
+          ],
+          "row": 0,
+          "col": 3
+        },
+        {
+          "name": "Vladimir",
+          "cost": 5,
+          "stars": 2,
+          "unlock": true,
+          "items": [
+            "JG",
+            "HoJ",
+            "Archangel"
+          ],
+          "row": 3,
+          "col": 6
+        },
+        {
+          "name": "Samira",
+          "cost": 2,
+          "stars": 2,
+          "unlock": true,
+          "items": [],
+          "row": 3,
+          "col": 2
+        },
+        {
+          "name": "Nasus",
+          "cost": 3,
+          "stars": 2,
+          "unlock": false,
+          "items": [],
+          "row": 0,
+          "col": 2
+        },
+        {
+          "name": "K'Sante",
+          "cost": 2,
+          "stars": 2,
+          "unlock": false,
+          "items": [],
+          "row": 0,
+          "col": 4
+        },
+        {
+          "name": "Galio",
+          "cost": 3,
+          "stars": 2,
+          "unlock": false,
+          "items": [],
+          "row": 0,
+          "col": 5
+        },
+        {
+          "name": "Mel",
+          "cost": 5,
+          "stars": 2,
+          "unlock": false,
+          "items": [],
+          "row": 3,
+          "col": 1
+        }
       ],
-      "augments": ["Đầu Tư Kiên Định", "Khuyến Mãi Kinh Nghiệm", "Lò Rèn Thần Thoại", "Trái Tim Hòa Nhịp"],
+      "augments": [
+        "Đầu Tư Kiên Định",
+        "Khuyến Mãi Kinh Nghiệm",
+        "Lò Rèn Thần Thoại",
+        "Trái Tim Hòa Nhịp"
+      ],
       "guide": "Cho Samira cầm đồ hộ Jhin đầu trận để tích đủ 275 giây Mê Hoặc mở khóa Thresh. Lên cấp 8 để đúng 1 tướng hàng đầu 1 vòng để mở khóa Vladimir."
     },
     {
@@ -138,21 +704,114 @@
       "winRate": "9.8%",
       "top4": "57.5%",
       "traits": [
-        { "name": "4 Hyperpop", "style": "gold" },
-        { "name": "3 Beach Pop", "style": "silver" },
-        { "name": "2 Thiên Tài", "style": "bronze" }
+        {
+          "name": "4 Hyperpop",
+          "style": "gold"
+        },
+        {
+          "name": "3 Beach Pop",
+          "style": "silver"
+        },
+        {
+          "name": "2 Thiên Tài",
+          "style": "bronze"
+        }
       ],
       "units": [
-        { "name": "Kobuko", "cost": 1, "stars": 3, "unlock": true, "items": ["Warmog", "Gargoyle", "Redemption"], "row": 0, "col": 3 },
-        { "name": "Teemo", "cost": 5, "stars": 2, "unlock": true, "items": ["BlueBuff", "JG", "Nashor"], "row": 3, "col": 6 },
-        { "name": "Ziggs", "cost": 1, "stars": 3, "unlock": false, "items": ["Shojin", "JG", "Rabadon"], "row": 3, "col": 0 },
-        { "name": "Lulu", "cost": 2, "stars": 3, "unlock": true, "items": ["Morello", "Statikk"], "row": 2, "col": 5 },
-        { "name": "Tristana", "cost": 2, "stars": 3, "unlock": true, "items": [], "row": 2, "col": 1 },
-        { "name": "Seraphine", "cost": 2, "stars": 2, "unlock": true, "items": [], "row": 3, "col": 2 },
-        { "name": "Swain", "cost": 3, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 2 },
-        { "name": "Illaoi", "cost": 3, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 4 }
+        {
+          "name": "Kobuko",
+          "cost": 1,
+          "stars": 3,
+          "unlock": true,
+          "items": [
+            "Warmog",
+            "Gargoyle",
+            "Redemption"
+          ],
+          "row": 0,
+          "col": 3
+        },
+        {
+          "name": "Teemo",
+          "cost": 5,
+          "stars": 2,
+          "unlock": true,
+          "items": [
+            "BlueBuff",
+            "JG",
+            "Nashor"
+          ],
+          "row": 3,
+          "col": 6
+        },
+        {
+          "name": "Ziggs",
+          "cost": 1,
+          "stars": 3,
+          "unlock": false,
+          "items": [
+            "Shojin",
+            "JG",
+            "Rabadon"
+          ],
+          "row": 3,
+          "col": 0
+        },
+        {
+          "name": "Lulu",
+          "cost": 2,
+          "stars": 3,
+          "unlock": true,
+          "items": [
+            "Morello",
+            "Statikk"
+          ],
+          "row": 2,
+          "col": 5
+        },
+        {
+          "name": "Tristana",
+          "cost": 2,
+          "stars": 3,
+          "unlock": true,
+          "items": [],
+          "row": 2,
+          "col": 1
+        },
+        {
+          "name": "Seraphine",
+          "cost": 2,
+          "stars": 2,
+          "unlock": true,
+          "items": [],
+          "row": 3,
+          "col": 2
+        },
+        {
+          "name": "Swain",
+          "cost": 3,
+          "stars": 2,
+          "unlock": false,
+          "items": [],
+          "row": 0,
+          "col": 2
+        },
+        {
+          "name": "Illaoi",
+          "cost": 3,
+          "stars": 2,
+          "unlock": false,
+          "items": [],
+          "row": 0,
+          "col": 4
+        }
       ],
-      "augments": ["Vé Kim Cương", "Đợi Chờ Là Hạnh Phúc", "Khu Giao Dịch", "Cầu Hồi Phục"],
+      "augments": [
+        "Vé Kim Cương",
+        "Đợi Chờ Là Hạnh Phúc",
+        "Khu Giao Dịch",
+        "Cầu Hồi Phục"
+      ],
       "guide": "Nâng Ziggs 2★ + lắp 1 mảnh đồ ngay 2-1 để mở khóa Kobuko. Slow-roll ở Cấp 5 nâng Ziggs 3★ & Kobuko 3★, tích đủ 900 Hype triệu hồi Teemo 5 vàng."
     },
     {
@@ -166,21 +825,114 @@
       "winRate": "9.4%",
       "top4": "56.8%",
       "traits": [
-        { "name": "4 Pentakill", "style": "gold" },
-        { "name": "2 Đồ Tể", "style": "silver" },
-        { "name": "2 Vệ Sĩ", "style": "bronze" }
+        {
+          "name": "4 Pentakill",
+          "style": "gold"
+        },
+        {
+          "name": "2 Đồ Tể",
+          "style": "silver"
+        },
+        {
+          "name": "2 Vệ Sĩ",
+          "style": "bronze"
+        }
       ],
       "units": [
-        { "name": "Kayle", "cost": 4, "stars": 2, "unlock": true, "items": ["Guinsoo", "JG", "Gunblade"], "row": 3, "col": 0 },
-        { "name": "Smeech", "cost": 7, "stars": 2, "unlock": true, "items": ["BT", "Titan", "IE"], "row": 1, "col": 5 },
-        { "name": "Yorick", "cost": 3, "stars": 2, "unlock": false, "items": ["Warmog", "Spirit", "Gargoyle"], "row": 0, "col": 3 },
-        { "name": "Mordekaiser", "cost": 5, "stars": 2, "unlock": true, "items": ["Warmog", "DragonClaw"], "row": 0, "col": 4 },
-        { "name": "Olaf", "cost": 1, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 2 },
-        { "name": "Swain", "cost": 3, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 5 },
-        { "name": "Galio", "cost": 3, "stars": 2, "unlock": false, "items": [], "row": 0, "col": 1 },
-        { "name": "Mel", "cost": 5, "stars": 2, "unlock": false, "items": [], "row": 3, "col": 1 }
+        {
+          "name": "Kayle",
+          "cost": 4,
+          "stars": 2,
+          "unlock": true,
+          "items": [
+            "Guinsoo",
+            "JG",
+            "Gunblade"
+          ],
+          "row": 3,
+          "col": 0
+        },
+        {
+          "name": "Smeech",
+          "cost": 7,
+          "stars": 2,
+          "unlock": true,
+          "items": [
+            "BT",
+            "Titan",
+            "IE"
+          ],
+          "row": 1,
+          "col": 5
+        },
+        {
+          "name": "Yorick",
+          "cost": 3,
+          "stars": 2,
+          "unlock": false,
+          "items": [
+            "Warmog",
+            "Spirit",
+            "Gargoyle"
+          ],
+          "row": 0,
+          "col": 3
+        },
+        {
+          "name": "Mordekaiser",
+          "cost": 5,
+          "stars": 2,
+          "unlock": true,
+          "items": [
+            "Warmog",
+            "DragonClaw"
+          ],
+          "row": 0,
+          "col": 4
+        },
+        {
+          "name": "Olaf",
+          "cost": 1,
+          "stars": 2,
+          "unlock": false,
+          "items": [],
+          "row": 0,
+          "col": 2
+        },
+        {
+          "name": "Swain",
+          "cost": 3,
+          "stars": 2,
+          "unlock": false,
+          "items": [],
+          "row": 0,
+          "col": 5
+        },
+        {
+          "name": "Galio",
+          "cost": 3,
+          "stars": 2,
+          "unlock": false,
+          "items": [],
+          "row": 0,
+          "col": 1
+        },
+        {
+          "name": "Mel",
+          "cost": 5,
+          "stars": 2,
+          "unlock": false,
+          "items": [],
+          "row": 3,
+          "col": 1
+        }
       ],
-      "augments": ["Nhạc Hội Pentakill", "Vương Miện Chiến Thuật", "Lên Cấp Vượt Trội", "Cắm Rễ Phân Tán"],
+      "augments": [
+        "Nhạc Hội Pentakill",
+        "Vương Miện Chiến Thuật",
+        "Lên Cấp Vượt Trội",
+        "Cắm Rễ Phân Tán"
+      ],
       "guide": "Kích 4 Pentakill ở Cấp 7 để mở khóa Kayle. Lên cấp 9 kích cùng lúc 8-9 tộc/hệ không độc nhất để mở khóa siêu chủ lực 7 vàng Smeech."
     }
   ],
@@ -215,16 +967,60 @@
     }
   ],
   "unlocks": [
-    { "name": "Kobuko", "cost": 1, "req": "Nâng Ziggs 2★ và lắp cho Ziggs 1 mảnh trang bị." },
-    { "name": "Seraphine", "cost": 2, "req": "Roll (làm mới cửa hàng) 4 lần trước vòng đi chợ Stage 2." },
-    { "name": "Samira", "cost": 2, "req": "Cho một tướng Classical, Renegade hoặc Trickshot cầm 2 trang bị." },
-    { "name": "Lulu", "cost": 2, "req": "Kích hoạt Hyperpop và để tướng Hyperpop tung chiêu tổng cộng 10 lần." },
-    { "name": "Tristana", "cost": 2, "req": "Kích hoạt Hyperpop và đạt 5 mạng hạ gục." },
-    { "name": "Thresh", "cost": 4, "req": "Kẻ địch bị hiệu ứng Mê Hoặc (Captivate) của Classical tổng cộng 275 giây." },
-    { "name": "Kayle", "cost": 4, "req": "Đạt Cấp 7 + đưa lên sân 4 tướng Pentakill hoặc Swiftstriker khác nhau." },
-    { "name": "Vladimir", "cost": 5, "req": "Đạt Cấp 8 + chỉ đặt duy nhất 1 tướng ở 2 hàng đầu bàn cờ khi giao tranh." },
-    { "name": "Teemo", "cost": 5, "req": "Tích lũy đủ 900 điểm Hype của tộc Hyperpop." },
-    { "name": "Mordekaiser", "cost": 5, "req": "Đạt tổng 9-10 cấp sao của tộc Pentakill." },
-    { "name": "Smeech", "cost": 7, "req": "Đạt Cấp 9 + kích hoạt cùng lúc 8 đến 9 tộc/hệ không độc nhất trên bàn cờ." }
+    {
+      "name": "Kobuko",
+      "cost": 1,
+      "req": "Nâng Ziggs 2★ và lắp cho Ziggs 1 mảnh trang bị."
+    },
+    {
+      "name": "Seraphine",
+      "cost": 2,
+      "req": "Roll (làm mới cửa hàng) 4 lần trước vòng đi chợ Stage 2."
+    },
+    {
+      "name": "Samira",
+      "cost": 2,
+      "req": "Cho một tướng Classical, Renegade hoặc Trickshot cầm 2 trang bị."
+    },
+    {
+      "name": "Lulu",
+      "cost": 2,
+      "req": "Kích hoạt Hyperpop và để tướng Hyperpop tung chiêu tổng cộng 10 lần."
+    },
+    {
+      "name": "Tristana",
+      "cost": 2,
+      "req": "Kích hoạt Hyperpop và đạt 5 mạng hạ gục."
+    },
+    {
+      "name": "Thresh",
+      "cost": 4,
+      "req": "Kẻ địch bị hiệu ứng Mê Hoặc (Captivate) của Classical tổng cộng 275 giây."
+    },
+    {
+      "name": "Kayle",
+      "cost": 4,
+      "req": "Đạt Cấp 7 + đưa lên sân 4 tướng Pentakill hoặc Swiftstriker khác nhau."
+    },
+    {
+      "name": "Vladimir",
+      "cost": 5,
+      "req": "Đạt Cấp 8 + chỉ đặt duy nhất 1 tướng ở 2 hàng đầu bàn cờ khi giao tranh."
+    },
+    {
+      "name": "Teemo",
+      "cost": 5,
+      "req": "Tích lũy đủ 900 điểm Hype của tộc Hyperpop."
+    },
+    {
+      "name": "Mordekaiser",
+      "cost": 5,
+      "req": "Đạt tổng 9-10 cấp sao của tộc Pentakill."
+    },
+    {
+      "name": "Smeech",
+      "cost": 7,
+      "req": "Đạt Cấp 9 + kích hoạt cùng lúc 8 đến 9 tộc/hệ không độc nhất trên bàn cờ."
+    }
   ]
 }

@@ -2,458 +2,1205 @@
   "meta": {
     "patch": "19.1c",
     "setNumber": 19,
-    "lastUpdated": "12:31 28/12/2026 (UTC+7)",
+    "lastUpdated": "22:56 28/12/2026 (UTC+7)",
     "source": "MetaTFT Set 19 (Nhạc Hội Muôn Màu)"
   },
   "liveUnits": [
     {
-      "name": "Jax",
+      "apiName": "DA_Elise19",
+      "name": "Elise",
       "cost": 1,
       "traits": [
-        "EDM",
-        "Vệ Sĩ"
-      ]
+        "Ionic Spark",
+        "Hát Chính"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/elise/ui/t_19_elise_teamplanner_portrait.png"
     },
     {
+      "apiName": "DA_Gnar19",
+      "name": "Gnar",
+      "cost": 1,
+      "traits": [
+        "Pentakill",
+        "Xạ Thuật Sư"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/gnar/ui/t_19_gnar_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Katarina19",
+      "name": "Katarina",
+      "cost": 1,
+      "traits": [
+        "Cổ Điển",
+        "Đồ Tể"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/katarina/ui/t_19_katarina_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Kayn19",
+      "name": "Kayn",
+      "cost": 1,
+      "traits": [
+        "Heartsteel",
+        "Đồ Tể"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/kayn/ui/t_19_kayn_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Kennen19",
       "name": "Kennen",
       "cost": 1,
       "traits": [
         "True Damage",
-        "Vệ Sĩ",
-        "Thủ Lĩnh"
-      ]
+        "Vệ Sĩ"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/kennen/ui/t_19_kennen_teamplanner_portrait.png"
     },
     {
+      "apiName": "DA_Kobuko19",
+      "name": "Kobuko",
+      "cost": 1,
+      "traits": [
+        "Hyperpop",
+        "Hát Chính"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/kobuko/ui/t_19_kobuko_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Lillia19",
       "name": "Lillia",
       "cost": 1,
       "traits": [
         "K/DA",
         "Vệ Sĩ"
-      ]
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/lillia/ui/t_19_lillia_teamplanner_portrait.png"
     },
     {
-      "name": "Leona",
+      "apiName": "DA_Neeko19",
+      "name": "Neeko",
       "cost": 1,
       "traits": [
-        "Pentakill",
-        "Vệ Sĩ"
-      ]
+        "K/DA",
+        "Encore",
+        "Phi Thường"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/neeko/ui/t_19_neeko_teamplanner_portrait.png"
     },
     {
-      "name": "Ziggs",
-      "cost": 1,
-      "traits": [
-        "Hyperpop",
-        "Pháp Sư"
-      ]
-    },
-    {
-      "name": "Kobuko",
-      "cost": 1,
-      "traits": [
-        "Hyperpop",
-        "Dũng Sĩ"
-      ]
-    },
-    {
+      "apiName": "DA_Olaf19",
       "name": "Olaf",
       "cost": 1,
       "traits": [
         "Pentakill",
+        "Rock",
         "Dũng Sĩ"
-      ]
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/olaf/ui/t_19_olaf_teamplanner_portrait.png"
     },
     {
-      "name": "Malzahar",
+      "apiName": "DA_Sett19",
+      "name": "Sett",
       "cost": 1,
       "traits": [
-        "Composer",
-        "Pháp Sư"
-      ]
+        "Heartsteel",
+        "Hát Chính"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/sett/ui/t_set19_sett_teamplanner_256x256.png"
     },
     {
+      "apiName": "DA_Taric19",
+      "name": "Taric",
+      "cost": 1,
+      "traits": [
+        "Beach Pop",
+        "Dũng Sĩ"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/taric/ui/t_19_taric_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Varus19",
+      "name": "Varus",
+      "cost": 1,
+      "traits": [
+        "Rock",
+        "Encore"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/varus/ui/t_19_varus_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Yunara19",
+      "name": "Yunara",
+      "cost": 1,
+      "traits": [
+        "Ionic Spark",
+        "Tốc Kích"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/yunara/ui/t_19_yunara_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Ziggs19",
+      "name": "Ziggs",
+      "cost": 1,
+      "traits": [
+        "Hyperpop",
+        "Pháp Sư",
+        "Tốc Kích"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/ziggs/ui/t_19_ziggs_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Zoe19",
+      "name": "Zoe",
+      "cost": 1,
+      "traits": [
+        "Beach Pop",
+        "Pháp Sư"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/zoe/ui/t_19_zoe_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Annie19",
+      "name": "Annie",
+      "cost": 2,
+      "traits": [
+        "Ionic Spark",
+        "Pháp Sư",
+        "Dũng Sĩ"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/annie/ui/t_19_annie_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Ashe19",
       "name": "Ashe",
       "cost": 2,
       "traits": [
         "Beach Pop",
-        "Xạ Thuật Sư"
-      ]
+        "Tốc Kích"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/ashe/ui/t_19_ashe_teamplanner_portrait.png"
     },
     {
-      "name": "Seraphine",
+      "apiName": "DA_Camille19",
+      "name": "Camille",
       "cost": 2,
       "traits": [
-        "Indie",
-        "K/DA",
-        "Pháp Sư"
-      ]
+        "Rock",
+        "Đồ Tể"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/camille_/ui/t_19_camille_teamplanner_portrait.png"
     },
     {
+      "apiName": "DA_Ezreal19",
+      "name": "Ezreal",
+      "cost": 2,
+      "traits": [
+        "Heartsteel",
+        "Encore"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/ezreal/ui/t_19_ezreal_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Gragas19",
+      "name": "Gragas",
+      "cost": 2,
+      "traits": [
+        "K/DA",
+        "Dũng Sĩ"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/gragas/ui/t_19_gragas_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Illaoi19",
+      "name": "Illaoi",
+      "cost": 2,
+      "traits": [
+        "Illbeats",
+        "Hát Chính"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/illaoi/ui/t_19_illaoi_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Jax19",
+      "name": "Jax",
+      "cost": 2,
+      "traits": [
+        "EDM",
+        "Vệ Sĩ",
+        "Tốc Kích"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/jax/ui/t_19_jax_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Karthus19",
+      "name": "Karthus",
+      "cost": 2,
+      "traits": [
+        "Pentakill",
+        "Pháp Sư"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/karthus/ui/t_19_karthus_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Lucian19",
+      "name": "Lucian",
+      "cost": 2,
+      "traits": [
+        "Jazz",
+        "Hitmaker",
+        "Encore"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/lucian/ui/t_19_lucian_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Lulu19",
       "name": "Lulu",
       "cost": 2,
       "traits": [
         "Hyperpop",
-        "Thiên Tài"
-      ]
+        "Biên Đạo"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/lulu/ui/t_19_lulu_teamplanner_portrait.png"
     },
     {
-      "name": "Tristana",
+      "apiName": "DA_Lux19",
+      "name": "Lux",
       "cost": 2,
       "traits": [
-        "Hyperpop",
-        "Xạ Thuật Sư"
-      ]
+        "Ionic Spark",
+        "Phi Thường"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/lux/ui/t_19_lux_teamplanner_portrait.png"
     },
     {
+      "apiName": "DA_Nasus19",
+      "name": "Nasus",
+      "cost": 2,
+      "traits": [
+        "Cổ Điển",
+        "Vệ Sĩ"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/nasus/ui/t_19_nasus_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Qiyana19",
+      "name": "Qiyana",
+      "cost": 2,
+      "traits": [
+        "True Damage",
+        "Ngoại Đạo"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/qiyana/ui/t_19_qiyana_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_RenataGlasc19",
+      "name": "Renata Glasc",
+      "cost": 2,
+      "traits": [
+        "Cổ Điển",
+        "Biên Đạo"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/renataglasc/ui/adjusted/t_set19_renata_portrait_adj_128x128.png"
+    },
+    {
+      "apiName": "DA_Renekton19",
+      "name": "Renekton",
+      "cost": 2,
+      "traits": [
+        "Beach Pop",
+        "Hát Chính"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/renekton/ui/t_19_renekton_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Samira19",
       "name": "Samira",
       "cost": 2,
       "traits": [
         "Cổ Điển",
+        "Ngoại Đạo",
         "Xạ Thuật Sư"
-      ]
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/samira/ui/adjusted/t_set19_samira_portrait_adj_128x128.png"
     },
     {
-      "name": "Vi",
+      "apiName": "DA_Seraphine19_Indie",
+      "name": "Seraphine",
       "cost": 2,
       "traits": [
-        "EDM",
-        "Đồ Tể"
-      ]
+        "Indie"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/seraphine/ui/t_set19_seraphinef1_portrait_128x128.png"
     },
     {
-      "name": "K'Sante",
+      "apiName": "DA_Tristana19",
+      "name": "Tristana",
       "cost": 2,
+      "traits": [
+        "Hyperpop",
+        "Hitmaker"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/tristana/ui/t_19_tristana_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Alune19",
+      "name": "Alune",
+      "cost": 4,
       "traits": [
         "Heartsteel",
-        "Vệ Sĩ"
-      ]
+        "Quản Lý",
+        "Phi Thường"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/alune/ui/t_19_alune_teamplanner_portrait.png"
     },
     {
+      "apiName": "DA_Amumu19",
+      "name": "Amumu",
+      "cost": 3,
+      "traits": [
+        "Emo"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/amumu/ui/t_19_amumu_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Bard19",
       "name": "Bard",
-      "cost": 2,
+      "cost": 3,
       "traits": [
         "Jazz",
-        "Thiên Tài"
-      ]
+        "Tốc Kích"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/bard/ui/t_19_bard_teamplanner_portrait.png"
     },
     {
-      "name": "Annie",
-      "cost": 3,
-      "traits": [
-        "Emo",
-        "Pháp Sư"
-      ]
-    },
-    {
-      "name": "Taric",
-      "cost": 3,
-      "traits": [
-        "Beach Pop",
-        "Vệ Sĩ"
-      ]
-    },
-    {
-      "name": "Yorick",
-      "cost": 3,
-      "traits": [
-        "Pentakill",
-        "Vệ Sĩ"
-      ]
-    },
-    {
-      "name": "Syndra",
-      "cost": 3,
-      "traits": [
-        "Beach Pop",
-        "Pháp Sư"
-      ]
-    },
-    {
-      "name": "Nasus",
-      "cost": 3,
-      "traits": [
-        "Cổ Điển",
-        "Vệ Sĩ"
-      ]
-    },
-    {
-      "name": "Galio",
-      "cost": 3,
-      "traits": [
-        "Cổ Điển",
-        "Thủ Lĩnh"
-      ]
-    },
-    {
-      "name": "Swain",
-      "cost": 3,
-      "traits": [
-        "Rock",
-        "Pháp Sư"
-      ]
-    },
-    {
-      "name": "Illaoi",
+      "apiName": "DA_Braum19",
+      "name": "Braum",
       "cost": 3,
       "traits": [
         "Illbeats",
         "Dũng Sĩ"
-      ]
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/braum/ui/t_19_braum_teamplanner_portrait.png"
     },
     {
+      "apiName": "DA_Briar19",
+      "name": "Briar",
+      "cost": 3,
+      "traits": [
+        "Ionic Spark",
+        "Đồ Tể"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/briar/ui/t_19_briar_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Ekko19",
+      "name": "Ekko",
+      "cost": 3,
+      "traits": [
+        "True Damage",
+        "Dũng Sĩ",
+        "Phi Thường"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/ekko/ui/t_19_ekko_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Evelynn19",
+      "name": "Evelynn",
+      "cost": 3,
+      "traits": [
+        "K/DA",
+        "Ngoại Đạo"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/evelynn/ui/t_19_evelynn_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Galio19",
+      "name": "Galio",
+      "cost": 3,
+      "traits": [
+        "Jazz",
+        "Hát Chính"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/galio/ui/t_19_galio_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Kaisa19",
+      "name": "Kai'Sa",
+      "cost": 3,
+      "traits": [
+        "K/DA",
+        "Xạ Thuật Sư"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/kaisa/ui/t_19_kaisa_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_KSante19",
+      "name": "K'Sante",
+      "cost": 3,
+      "traits": [
+        "Heartsteel",
+        "Vệ Sĩ"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/ksante/ui/t_19_ksante_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Malzahar19",
+      "name": "Malzahar",
+      "cost": 3,
+      "traits": [
+        "Nhạc Sĩ",
+        "Phi Thường"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/malzahar/ui/t_19_malzahar_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Senna19",
+      "name": "Senna",
+      "cost": 3,
+      "traits": [
+        "True Damage",
+        "Hitmaker"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/senna/ui/t_19_senna_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Swain19",
+      "name": "Swain",
+      "cost": 3,
+      "traits": [
+        "Rock",
+        "Pháp Sư",
+        "Hát Chính"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/swain/ui/t_19_swain_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Syndra19",
+      "name": "Syndra",
+      "cost": 3,
+      "traits": [
+        "Beach Pop",
+        "Biên Đạo"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/syndra/ui/t_19_syndra_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Thresh19",
+      "name": "Thresh",
+      "cost": 4,
+      "traits": [
+        "Cổ Điển",
+        "Hát Chính"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/thresh/ui/t_19_thresh_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Tibbers19",
+      "name": "Tibbers",
+      "cost": 3,
+      "traits": [
+        "Ionic Spark",
+        "Vệ Sĩ"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/tibbers/ui/t_19_tibbers_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Viego19",
+      "name": "Viego",
+      "cost": 3,
+      "traits": [
+        "Pentakill",
+        "Biên Đạo",
+        "Đồ Tể"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/viego/ui/t_19_viego_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Yuumi19",
+      "name": "Yuumi",
+      "cost": 4,
+      "traits": [
+        "Illbeats",
+        "Encore"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/yuumi/ui/t_19_yuumi_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_19_Ahri",
+      "name": "Ahri",
+      "cost": 4,
+      "traits": [
+        "K/DA",
+        "Biên Đạo"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/ahri/ui/t_19_ahri_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Alistar19",
+      "name": "Alistar",
+      "cost": 4,
+      "traits": [
+        "Đồng Quê"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/alistar/ui/t_19_alistar_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Aurora19",
+      "name": "Aurora",
+      "cost": 4,
+      "traits": [
+        "Ionic Spark",
+        "Ngoại Đạo"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/aurora/ui/t_19_aurora_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Draven19",
       "name": "Draven",
       "cost": 3,
       "traits": [
         "Illbeats",
         "Xạ Thuật Sư"
-      ]
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/draven/ui/t_19_draven_teamplanner_portrait.png"
     },
     {
-      "name": "Viego",
-      "cost": 3,
+      "apiName": "DA_Garen19",
+      "name": "Garen",
+      "cost": 4,
+      "traits": [
+        "Synthwave",
+        "Biên Đạo"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/garen/ui/t_19_garen_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Graves19",
+      "name": "Graves",
+      "cost": 4,
+      "traits": [
+        "Beach Pop",
+        "Ngoại Đạo"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/graves/ui/t_19_graves_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Jhin19",
+      "name": "Jhin",
+      "cost": 4,
+      "traits": [
+        "Cổ Điển",
+        "Encore"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/jhin/ui/t_19_jhin_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Jinx19",
+      "name": "Jinx",
+      "cost": 4,
+      "traits": [
+        "Ionic Spark",
+        "Hitmaker"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/jinx/ui/t_19_jinx_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Kayle19",
+      "name": "Kayle",
+      "cost": 4,
       "traits": [
         "Pentakill",
-        "Đồ Tể"
-      ]
+        "Tốc Kích"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/kayle/ui/t_19_kayle_teamplanner_portrait.png"
     },
     {
-      "name": "Braum",
-      "cost": 3,
+      "apiName": "DA_Leona19",
+      "name": "Leona",
+      "cost": 4,
+      "traits": [
+        "K/DA",
+        "Vệ Sĩ",
+        "Quản Lý"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/leona/ui/t_19_leona_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Locke19",
+      "name": "Locke",
+      "cost": 4,
+      "traits": [
+        "Rock",
+        "Tốc Kích"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/locke/ui/t_19_locke_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Mel19",
+      "name": "Mel",
+      "cost": 4,
+      "traits": [
+        "R&B",
+        "Pháp Sư"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/mel/ui/t_19_mel_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Shyvana19",
+      "name": "Shyvana",
+      "cost": 4,
+      "traits": [
+        "Ionic Spark",
+        "Hát Chính"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/shyvana/ui/t_19_shyvana_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Vayne19",
+      "name": "Vayne",
+      "cost": 4,
+      "traits": [
+        "Rock",
+        "Xạ Thuật Sư"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/vayne/ui/t_set19_vayne_portrait_128x128.png"
+    },
+    {
+      "apiName": "DA_Wukong19",
+      "name": "Ngộ Không",
+      "cost": 4,
+      "traits": [
+        "Cổ Phong"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/wukong/ui/t_19_wukong_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Xayah19",
+      "name": "Xayah",
+      "cost": 4,
+      "traits": [
+        "Cổ Phong",
+        "Hitmaker"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/xayah/ui/t_19_xayah_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Yasuo19",
+      "name": "Yasuo",
+      "cost": 4,
+      "traits": [
+        "True Damage",
+        "Đồ Tể"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/yasuo/ui/t_19_yasuo_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Yone19",
+      "name": "Yone",
+      "cost": 4,
       "traits": [
         "Heartsteel",
-        "Vệ Sĩ"
-      ]
+        "Đồ Tể"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/yone/ui/t_19_yone_teamplanner_portrait.png"
     },
     {
-      "name": "Amumu",
-      "cost": 3,
+      "apiName": "DA_Yorick19",
+      "name": "Yorick",
+      "cost": 4,
       "traits": [
-        "Emo",
-        "Vệ Sĩ"
-      ]
+        "Pentakill",
+        "Dũng Sĩ"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/yorick/ui/t_19_yorick_teamplanner_portrait.png"
     },
     {
+      "apiName": "DA_Zac19",
       "name": "Zac",
       "cost": 4,
       "traits": [
         "Beach Pop",
         "Dũng Sĩ"
-      ]
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/zac/ui/t_19_zac_teamplanner_portrait.png"
     },
     {
-      "name": "Jhin",
-      "cost": 4,
+      "apiName": "DA_AkaliKDA19",
+      "name": "Akali",
+      "cost": 5,
       "traits": [
-        "Cổ Điển",
-        "Xạ Thuật Sư"
-      ]
+        "K/DA"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/akali_kda/ui/t_set19_akali_portrait_128x128.png"
     },
     {
-      "name": "Thresh",
-      "cost": 4,
+      "apiName": "DA_Akali_TrueDamage19",
+      "name": "Akali",
+      "cost": 5,
       "traits": [
-        "Cổ Điển",
-        "Vệ Sĩ"
-      ]
+        "True Damage",
+        "Freestyle"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/akali_truedamage/ui/t_set19_akali_portrait_128x128.png"
     },
     {
-      "name": "Kayle",
-      "cost": 4,
+      "apiName": "DA_BaronNashor19",
+      "name": "Baron Nashor",
+      "cost": 5,
       "traits": [
-        "Pentakill",
-        "Thần Tốc"
-      ]
+        "Quái Vật Solo"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/baronnashor/baronnashor/textures/t_baronnashor19_faceicon.png"
     },
     {
-      "name": "Alistar",
-      "cost": 4,
+      "apiName": "DA_Aphelios19",
+      "name": "Aphelios",
+      "cost": 5,
       "traits": [
-        "Country",
-        "Vệ Sĩ"
-      ]
+        "Heartsteel"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/aphelios/ui/t_19_aphelios_teamplanner_portrait.png"
     },
     {
-      "name": "Aurora",
-      "cost": 4,
+      "apiName": "DA_DrMundo19",
+      "name": "Dr. Mundo",
+      "cost": 5,
+      "traits": [
+        "Hãng Đĩa",
+        "Quản Lý"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/drmundo/ui/t_19_drmundo_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Gwen19",
+      "name": "Gwen",
+      "cost": 5,
       "traits": [
         "Ionic Spark",
-        "Pháp Sư"
-      ]
+        "Du Dương"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/gwen/ui/t_19_gwen_teamplanner_portrait.png"
     },
     {
-      "name": "Locke",
-      "cost": 4,
-      "traits": [
-        "Ionic Spark",
-        "Tạo Hit"
-      ]
-    },
-    {
-      "name": "Kai'Sa",
-      "cost": 4,
-      "traits": [
-        "K/DA",
-        "Xạ Thuật Sư"
-      ]
-    },
-    {
-      "name": "Twisted Fate",
-      "cost": 4,
-      "traits": [
-        "Tango",
-        "Pháp Sư"
-      ]
-    },
-    {
-      "name": "Vladimir",
+      "apiName": "DA_Janna19",
+      "name": "Janna",
       "cost": 5,
       "traits": [
-        "Cổ Điển",
-        "Pháp Sư"
-      ]
+        "Ân Phong",
+        "Cổ Phong",
+        "Phi Thường"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/janna/ui/t_19_janna_teamplanner_portrait.png"
     },
     {
-      "name": "Mel",
+      "apiName": "DA_MissFortune19",
+      "name": "Miss Fortune",
       "cost": 5,
       "traits": [
-        "R&B",
-        "Pháp Sư"
-      ]
+        "8-Bit",
+        "Hitmaker"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/missfortune/ui/t_19_missfortune_teamplanner_portrait.png"
     },
     {
-      "name": "Teemo",
-      "cost": 5,
-      "traits": [
-        "Hype Man",
-        "Hyperpop",
-        "Thiên Tài"
-      ]
-    },
-    {
+      "apiName": "DA_Mordekaiser19",
       "name": "Mordekaiser",
       "cost": 5,
       "traits": [
-        "Pentakill",
-        "Vệ Sĩ"
-      ]
+        "Pentakill"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/mordekaiser/ui/t_19_mordekaiser_teamplanner_portrait.png"
     },
     {
+      "apiName": "DA_Nidalee19",
+      "name": "Nidalee",
+      "cost": 5,
+      "traits": [
+        "Mariachi",
+        "Biên Đạo"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/nidalee/ui/t_19_nidalee_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Nunu19",
+      "name": "Nunu & Willump",
+      "cost": 5,
+      "traits": [
+        "Disco",
+        "Hát Chính"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/nunu/ui/t_19_nunu_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Pyke19",
       "name": "Pyke",
       "cost": 5,
       "traits": [
         "Rock",
         "Ngoại Đạo"
-      ]
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/pyke/ui/t_19_pyke_teamplanner_portrait.png"
     },
     {
+      "apiName": "DA_Rell19",
+      "name": "Rell",
+      "cost": 5,
+      "traits": [
+        "R&B",
+        "Phối Nhịp"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/rell/ui/t_19_rell_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Sona19",
+      "name": "Sona",
+      "cost": 5,
+      "traits": [
+        "Nhà Sản Xuất",
+        "Collab"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/sona/ui/t_sona19_base_teamplannerportait.png"
+    },
+    {
+      "apiName": "DA_Smeech19",
       "name": "Smeech",
-      "cost": 7,
+      "cost": 5,
       "traits": [
-        "Tạo Hit",
-        "Ngoại Đạo"
-      ]
+        "Jazz",
+        "Đồ Tể"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/smeech/ui/t_19_smeech_teamplanner_portrait.png"
     },
     {
-      "name": "Baron Nashor",
-      "cost": 7,
+      "apiName": "DA_Taliyah19",
+      "name": "Taliyah",
+      "cost": 5,
       "traits": [
-        "One Monster Band",
+        "Beach Pop",
+        "Encore"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/taliyah/ui/t_19_taliyah_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Teemo19",
+      "name": "Teemo",
+      "cost": 5,
+      "traits": [
+        "Hyperpop",
+        "Khuấy Động"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/teemo/ui/t_19_teemo_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_TwistedFate19",
+      "name": "Twisted Fate",
+      "cost": 5,
+      "traits": [
+        "Tango",
+        "Xạ Thuật Sư"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/twisted_fate/ui/t_19_twistedfate_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Vi19",
+      "name": "Vi",
+      "cost": 5,
+      "traits": [
+        "EDM",
         "Dũng Sĩ"
-      ]
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/vi/ui/t_19_vi_teamplanner_portrait.png"
     },
     {
+      "apiName": "DA_Vladimir19",
+      "name": "Vladimir",
+      "cost": 5,
+      "traits": [
+        "Cổ Điển",
+        "Pháp Sư"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/vladimir/ui/t_19_vladimir_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Zeri19",
+      "name": "Zeri",
+      "cost": 5,
+      "traits": [
+        "Goth",
+        "Tốc Kích"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/zeri/ui/t_19_zeri_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_LeeSin19",
+      "name": "Lee Sin",
+      "cost": 5,
+      "traits": [
+        "Cổ Phong"
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/leesin/ui/t_19_leesin_teamplanner_portrait.png"
+    },
+    {
+      "apiName": "DA_Rakan19",
       "name": "Rakan",
-      "cost": 7,
+      "cost": 5,
       "traits": [
         "Boy Band",
         "Biên Đạo"
-      ]
-    },
-    {
-      "name": "Sona",
-      "cost": 7,
-      "traits": [
-        "Collab",
-        "Producer",
-        "Thiên Tài"
-      ]
+      ],
+      "iconUrl": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/rakan/ui/t_19_rakan_teamplanner_portrait.png"
     }
   ],
   "liveTraits": [
     {
-      "name": "K/DA",
-      "breakpoints": "3 / 5 / 7 / 10 / 13 / 15 ★",
-      "desc": "Tính theo tổng cấp sao các tướng K/DA trên sân. Đạt mốc Kim Cương nâng cấp toàn bộ lên 4 sao."
+      "name": "Pháp Sư",
+      "breakpoints": "2/4/6",
+      "desc": "Đội của bạn nhận Sức Mạnh Phép Thuật, tướng Pháp Sư nhận nhiều hơn.<br><br><row>(2) @NonArcanistAP*100@%&nbsp;%i:scaleAP%, @ArcanistAP*100@%&nbsp;%i:scaleAP% cho Pháp Sư</row><br><row>(4) @NonArcanistAP*100@%&nbsp;%i:scaleAP%, @ArcanistAP*100@%&nbsp;%i:scaleAP% cho Pháp Sư</row><br><row>(6) @NonArcanistAP*100@%&nbsp;%i:scaleAP%, @ArcanistAP*100@%&nbsp;%i:scaleAP% cho Pháp Sư</row>"
     },
     {
-      "name": "Pentakill",
-      "breakpoints": "3 / 5 / 7",
-      "desc": "Tăng SMCK & SMPT, kết liễu kẻ địch dưới 10% máu và triệu hồi quỷ trợ chiến."
+      "name": "Ngoại Đạo",
+      "breakpoints": "2/3/4/5",
+      "desc": "Tướng Ngoại Đạo được tăng <TFTKeyword>Chuẩn Xác</TFTKeyword>, Tỉ Lệ Chí Mạng và Sát Thương Chí Mạng.<br><br><row>(2) @CritChance*100@%&nbsp;%i:scaleCrit%,  @CritDamage*100@%&nbsp;%i:scaleCritMult%</row><br><row>(3) @CritChance*100@%&nbsp;%i:scaleCrit%,  @CritDamage*100@%&nbsp;%i:scaleCritMult%</row><br><row>(4) @CritChance*100@%&nbsp;%i:scaleCrit%, @CritDamage*100@%&nbsp;%i:scaleCritMult%</row><br><row>(5) @CritChance*100@%&nbsp;%i:scaleCrit%, @CritDamage*100@%&nbsp;%i:scaleCritMult% Ngoài ra, Ngoại Đạo nhận @Durability*100@% Chống Chịu.</row>"
     },
     {
-      "name": "Hyperpop",
-      "breakpoints": "2 / 3 / 4 / 5",
-      "desc": "Tích điểm Hype sau mỗi giao tranh để nhận hũ thưởng và mở khóa Teemo."
+      "name": "Hitmaker",
+      "breakpoints": "2/4",
+      "desc": "Tướng Hitmaker nhận @BaseAD_1*100@% Sức Mạnh Công Kích. Những tướng Hitmaker có nhiều trang bị nhất trở thành Tai To Mặt Lớn, nhận thêm nhiều Sức Mạnh Công Kích hơn nữa.<br><br><row>(2) @NumHitmakers@ Tai To Mặt Lớn, @BonusAD*100@%&nbsp;%i:scaleAD% </row><br><row>(4) @NumHitmakers@ Tai To Mặt Lớn, @BonusAD*100@%&nbsp;%i:scaleAD%</row>"
     },
     {
-      "name": "Classical (Cổ Điển)",
-      "breakpoints": "2 / 4 / 6",
-      "desc": "Làm Mê Hoặc kẻ địch, giảm sát thương của chúng và khuếch đại sát thương tướng Cổ Điển."
+      "name": "Vệ Sĩ",
+      "breakpoints": "2/4/6",
+      "desc": "Khi còn ít nhất 1 tướng Vệ Sĩ sống sót, đội của bạn nhận @NonBodyguardDefenses_1@ Giáp và Kháng Phép. Các tướng Vệ Sĩ nhận nhiều hơn.<br><br><row>(2) @TooltipBodyguardExtraDefenses@&nbsp;%i:scaleArmor%%i:scaleMR%</row><br><row>(4) @TooltipBodyguardExtraDefenses@&nbsp;%i:scaleArmor%%i:scaleMR%</row><br><row>(6) @TooltipBodyguardExtraDefenses@&nbsp;%i:scaleArmor%%i:scaleMR%</row>"
     },
     {
-      "name": "Beach Pop",
-      "breakpoints": "3 / 5 / 7",
-      "desc": "Đặt nhạc cụ trên sân đấu để cường hóa chỉ số cho đồng minh đứng cạnh."
+      "name": "Hát Chính",
+      "breakpoints": "2/4/6",
+      "desc": "Đội của bạn được tăng @AllyMaxHealth_1@ Máu. Tướng Hát Chính được tăng nhiều hơn và lượng này tăng thêm sau lần thi triển đầu tiên.<br><br><row>(2) @TitanPreCast*100@%&nbsp;%i:scaleHealth%, tăng lên thành @TitanPostCast*100@%&nbsp;%i:scaleHealth%</row><br><row>(4) @TitanPreCast*100@%&nbsp;%i:scaleHealth%, tăng lên thành @TitanPostCast*100@%&nbsp;%i:scaleHealth%</row><br><row>(6) @TitanPreCast*100@%&nbsp;%i:scaleHealth%, tăng lên thành @TitanPostCast*100@%&nbsp;%i:scaleHealth%</row>"
     },
     {
-      "name": "True Damage",
-      "breakpoints": "3 / 5",
-      "desc": "Chọn mặt đĩa A-Side (chuỗi thắng) hoặc B-Side (chuỗi thua) để tích Bling đổi thưởng."
-    },
-    {
-      "name": "Heartsteel",
-      "breakpoints": "1 / 3 / 5 / 7",
-      "desc": "Cung cấp chỉ số cộng dồn và chọn 1 thành viên làm Ngôi Sao để cường hóa."
-    },
-    {
-      "name": "Illbeats",
-      "breakpoints": "2 / 3 / 4",
-      "desc": "Phân bổ điểm trên bàn DJ Mixer để tùy chỉnh chỉ số cho toàn đội."
-    },
-    {
-      "name": "Ionic Spark",
-      "breakpoints": "3 / 5 / 7",
-      "desc": "Khán giả cổ vũ và ném quà hỗ trợ sức mạnh/tài nguyên xuống sân khi giao tranh."
+      "name": "Biên Đạo",
+      "breakpoints": "2/3/4/5",
+      "desc": "Đồng minh bắt đầu ở 2 hàng trước sẽ nhận Lá Chắn. Tất cả các đồng minh khác sẽ nhận Khuếch Đại Sát Thương. Tướng Biên Đạo nhận gấp đôi. <br><br><row>(2) @Shield@ Lá Chắn; @DamageAmp*100@%&nbsp;%i:scaleDA% </row><br><row>(3) @Shield@ Lá Chắn; @DamageAmp*100@%&nbsp;%i:scaleDA% </row><br><row>(4) @Shield@ Lá Chắn; @DamageAmp*100@%&nbsp;%i:scaleDA%  </row><br><row>(5) @Shield@ Lá Chắn; @DamageAmp*100@%&nbsp;%i:scaleDA% </row>"
     },
     {
       "name": "Rock",
-      "breakpoints": "3 / 4 / 5 / 7",
-      "desc": "Triệu hồi Thần Tượng Địa Ngục trợ chiến theo tổng cấp sao tướng Rock."
-    },
-    {
-      "name": "Jazz",
-      "breakpoints": "2 / 3 / 4",
-      "desc": "Tăng Máu tối đa và Sát thương với mỗi tộc/hệ không độc nhất đang kích hoạt."
+      "breakpoints": "3/4/5/7",
+      "desc": "<row>(3) Triệu hồi Thần Tượng Hỏa Ngục. </row><br><row>(4) Hắn hồi máu bằng @HealPercent*100@% sát thương do tướng Rock gây ra.</row><br><row>(5) Khi tung chiêu, hắn tung ra 1 phát bắn khổng lồ xuyên qua nhiều kẻ địch nhất!</row><br><row>(7) Sau mỗi @DamageRepeatDuration@ giây nó tồn tại, @DamageRepeatNumTargets@ tia đạn bắn vào kẻ địch ở gần, lặp lại @DamageRepeatPercent*100@% sát thương các tướng Rock đã gây ra dưới dạng sát thương phép.</row>"
     },
     {
       "name": "EDM",
       "breakpoints": "2",
-      "desc": "Cường hóa kỹ năng của Jax và Vi bắn tia năng lượng."
+      "desc": "<row>(2) Các Kỹ Năng EDM trở nên khó hơn, xịn hơn, nhanh hơn và mạnh mẽ hơn.</row>"
     },
     {
-      "name": "Vệ Sĩ (Bodyguard)",
-      "breakpoints": "2 / 4 / 6",
-      "desc": "Tăng Giáp & Kháng Phép cho toàn đội khi còn ít nhất 1 Vệ Sĩ sống."
+      "name": "Encore",
+      "breakpoints": "2/4",
+      "desc": "Khi các tướng Encore bắn ra đường đạn bằng Kỹ Năng của mình, họ bắn thêm một đường đạn với hiệu quả giảm đi. <br><br><row>(2) @RecastEffectiveness*100@% hiệu lực</row><br><row>(4) @RecastEffectiveness*100@% hiệu lực</row>"
     },
     {
-      "name": "Pháp Sư (Arcanist)",
-      "breakpoints": "2 / 4 / 6",
-      "desc": "Tăng Sức Mạnh Phép Thuật cho toàn đội và tăng mạnh cho Pháp Sư."
+      "name": "Dũng Sĩ",
+      "breakpoints": "2/4/6",
+      "desc": "Các tướng Dũng Sĩ nhận Chống Chịu, tăng thêm dựa trên Máu đã mất của họ.<br><br><row>(2) @MinFrontmanDurability*100@%&nbsp;%i:scaleDR% - @MaxFrontmanDurability*100@%&nbsp;%i:scaleDR%</row><br><row>(4) @MinFrontmanDurability*100@%&nbsp;%i:scaleDR% - @MaxFrontmanDurability*100@%&nbsp;%i:scaleDR%</row><br><row>(6) @MinFrontmanDurability*100@%&nbsp;%i:scaleDR% - @MaxFrontmanDurability*100@%&nbsp;%i:scaleDR%</row>"
     },
     {
-      "name": "Xạ Thuật Sư (Trickshot)",
-      "breakpoints": "2 / 3 / 4",
-      "desc": "Đòn đánh và kỹ năng nảy sang mục tiêu lân cận."
+      "name": "Hyperpop",
+      "breakpoints": "2/3/4/5",
+      "desc": "Tướng Hyperpop nhận Máu và Tốc Độ Đánh. Sau giao tranh người chơi, họ tạo ra @1StarPoints_1@/@2StarPoints_1@/@3StarPoints_1@/@4StarPoints_1@ Phấn Khích dựa trên cấp sao của mình + @KillsPerPoint_1@ Phấn Khích với mỗi lần tham gia hạ gục.<br><br>Mỗi khi bạn đạt Cấp Phấn Khích mới, nhận các phần thưởng đặc biệt! Ở các mốc hệ cao hơn, nhận thêm Phấn Khích!<br><br><row>(2) @BaseHealth@&nbsp;%i:scaleHealth%, @BaseAttackSpeed*100@%&nbsp;%i:scaleAS%</row><br><row>(3) @BaseHealth@&nbsp;%i:scaleHealth%, @BaseAttackSpeed*100@%&nbsp;%i:scaleAS%, @HypeMult@x Phấn Khích</row><br><row>(4) @BaseHealth@&nbsp;%i:scaleHealth%, @BaseAttackSpeed*100@%&nbsp;%i:scaleAS%, @HypeMult@x Phấn Khích</row><br><row>(5) @BaseHealth@&nbsp;%i:scaleHealth%, @BaseAttackSpeed*100@%&nbsp;%i:scaleAS%, @HypeMult@x Phấn Khích</row>"
+    },
+    {
+      "name": "Heartsteel",
+      "breakpoints": "1/3/5/7/7",
+      "desc": "<row>(1) Các thành viên Heartsteel trao cho đội của bạn hiệu ứng thưởng.</row><br><row>(3) Chọn 1 Bias, cường hóa Kỹ Năng của tướng đó.</row><br><row>(5) Chọn Bias thứ 2.</row><br><row>(7) Tướng Heartsteel nhận thêm @StanIncreaseTooltip1*100@% hiệu ứng thưởng Heartsteel đang kích hoạt.</row><br><row>(7) Tướng Heartsteel nhận thêm @StanIncreaseTooltip1*100@% hiệu ứng thưởng Heartsteel đang kích hoạt.<br><TFTRadiantItemBonus>Kim Cương:</TFTRadiantItemBonus> Hãy chuẩn bị tinh thần - HEARTSTEEL ĐÃ TRỞ LẠI!</row>"
+    },
+    {
+      "name": "Cổ Phong",
+      "breakpoints": "2/3/4",
+      "desc": "Các tướng Cổ Phong nhận thêm chỉ số, tăng theo cấp độ người chơi của bạn.<br><br><row>(2) @HeavenscaleStats@% %i:scaleAD%%i:scaleAP% và @HeavenscaleStats@ %i:scaleArmor%%i:scaleMR% mỗi cấp.</row><br><row>(3) và @HeavenscaleHPPercent*100@% %i:scaleHealth% mỗi cấp.</row><br><row>(4) Chọn giữa 2 Cuộn Thư mà các tướng Cổ Phong có thể trang bị. 1 trong 2 Cuộn Thư sẽ mở ra một con đường nguy hiểm đến Cấp 11.</row>"
+    },
+    {
+      "name": "Illbeats",
+      "breakpoints": "2/3/4",
+      "desc": "Mở Bàn Phối Nhạc Illbeats để phân bổ Decibel. Tướng Illbeats nhận các chỉ số khác nhau tùy theo bản phối của bạn. Đội của bạn nhận @SelflessStatMult*100@% của bản phối.<br><br><row>(2) @Remix@ Decibel</row><br><row>(3) @Remix@ Decibel</row><br><row>(4) @Remix@ Decibel. Bản phối sẽ mạnh hơn @StatMultMinusOne*100@%.</row>"
+    },
+    {
+      "name": "Ionic Spark",
+      "breakpoints": "3/5/7/10",
+      "desc": "Người hâm mộ cổ vũ các thành viên Ionic Spark bằng cách tặng quà mỗi @LetterFrequency@ giây. Các thành viên Ionic Spark nhận thêm Máu.<br><br><row>(3) @BonusHealth@&nbsp;%i:scaleHealth%; Những lá thư giúp hồi @LetterHealPercent*100@% Máu và cho thêm @LetterASGain*100@%&nbsp;%i:scaleAS%</row><br><row>(5) @BonusHealth@&nbsp;%i:scaleHealth%; Những món quà được cá nhân hóa, cho @PersonalGiftAD*100@%&nbsp;%i:scaleAD% hoặc @PersonalGiftAP*100@%&nbsp;%i:scaleAP%</row><br><row>(7) @BonusHealth@&nbsp;%i:scaleHealth%; Sau mỗi @PerformanceNumRounds_1@ giao tranh người chơi, nhận vàng và 1 vật phẩm tiêu thụ!</row><br><row>(10) Người hâm mộ tràn lên sân khấu!</row>"
+    },
+    {
+      "name": "K/DA",
+      "breakpoints": "3/5/7/10/13/15/21",
+      "desc": "Các tướng K/DA phát hành bài hát mới dựa trên tổng cấp sao của họ. Khi bắt đầu giao tranh và sau @MidCombatTrigger@ giây, họ nhận sức mạnh với mỗi bài hát của mình.<br><br><row>(3%i:star%) POP/STARS: Kỹ Năng tiêu hao ít hơn @ManaReduction*100@% Năng Lượng.</row><br><row>(5%i:star%) DRUM GO DUM: @MaxHealthShield*100@% %i:scaleHealth% Lá chắn trong @ShieldDuration@ giây.</row><br><row>(7%i:star%) VILLAIN: @DecayingAS*100@% %i:scaleAS% giảm dần theo thời gian trong @ASDuration@ giây.</row><br><row>(10%i:star%) I'LL SHOW YOU: Cường hóa tất cả hiệu ứng trước đó thêm @PreviousTraitBoostMinusOne*100@%.</row><br><row>(13%i:star%) WATCH ME: Làm Choáng tất cả kẻ địch trong @StunDuration@ giây.</row><br><row>(15%i:star%) FIRESTARTER: Kẻ địch chịu @PercentMaxHealthDamage*100@% sát thương phép theo Máu tối đa trong @DamageOverSeconds@ giây.</row><br><row>(@PrismaticStarLevels@%i:star%) GIRLS: Các thành viên K/DA thăng lên 4 sao. </row>"
+    },
+    {
+      "name": "Quản Lý",
+      "breakpoints": "2/3/4",
+      "desc": "Nhận 1 ô hào quang. Đồng minh đứng trên ô đó nhận hiệu ứng thưởng khi bắt đầu giao tranh và sau mỗi @Interval_1@ giây.<br><br><row>(2) @ADAP*100@%&nbsp;%i:scaleAD%%i:scaleAP%</row><br><row>(3) VÀ @Mana@ Năng Lượng</row><br><row>(4) VÀ họ rơi ra @Gold@ Vàng! (Tổng cộng: @Stack@)</row>"
+    },
+    {
+      "name": "Đồ Tể",
+      "breakpoints": "2/4/6",
+      "desc": "Tướng Đồ Tể nhận Tốc Độ Đánh và Hút Máu Toàn Phần, tăng thêm tối đa @IncreaseMaxBasedOnMissingHealth_1*100@% dựa trên lượng Máu đã mất của họ.<br><br><row>(2) @AttackSpeed*100@%&nbsp;%i:scaleAS%, @Omnivamp*100@%&nbsp;%i:scaleSV%</row><br><row>(4) @AttackSpeed*100@%&nbsp;%i:scaleAS%, @Omnivamp*100@%&nbsp;%i:scaleSV%</row><br><row>(6) @AttackSpeed*100@%&nbsp;%i:scaleAS%, @Omnivamp*100@%&nbsp;%i:scaleSV%</row>"
+    },
+    {
+      "name": "Beach Pop",
+      "breakpoints": "Độc nhất",
+      "desc": "Nhận các nhạc cụ có thể đặt trên bàn đấu để cường hóa đồng minh liền kề. Đồng minh được cường hóa hồi @HPRegen_1*100@% Máu mỗi @RegenEveryXSeconds_1@ giây.<br><br>Tướng Beach Pop được cường hóa nhận Tốc Độ Đánh và hồi Năng Lượng mỗi @RegenEveryXSeconds_1@ giây.<br><br><row>Placeholder so validation lets me chuck it in</row>"
+    },
+    {
+      "name": "Pentakill",
+      "breakpoints": "3/5/7/7",
+      "desc": "Các thành viên Pentakill nhận Sức Mạnh Công Kích và Sức Mạnh Phép Thuật.<br><br>Một số kẻ địch đầu tiên tụt xuống dưới @ExecuteThreshold*100@% Máu sẽ bị hành quyết và triệu hồi 1 ma sương đồng minh thế chỗ.<br><br><row>(3) @ADAP*100@% %i:scaleAD%%i:scaleAP%, @NumGhouls@ kẻ địch</row><br><row>(5) @ADAP*100@% %i:scaleAD%%i:scaleAP%, @NumGhouls@ kẻ địch</row><br><row>(7) @ADAP*100@% %i:scaleAD%%i:scaleAP%, @NumGhouls@ kẻ địch. Kẻ địch đầu tiên bị hạ gục thay vào đó sẽ triệu hồi Nữ Kỵ Sĩ Thép.</row><br><row>(7) @ADAP_3*100@% %i:scaleAD%%i:scaleAP%. MA SƯƠNG XÂU XÉ!!!!!!!</row>"
+    },
+    {
+      "name": "Phi Thường",
+      "breakpoints": "2/3/4/5",
+      "desc": "Đội của bạn nhận @AllyBonusManaRegen_1@ Hồi Năng Lượng. Tướng Phi Thường nhận nhiều hơn. <br><br><row>(2) @ProdigyBonusManaRegen@&nbsp;%i:scaleManaRegen%</row><br><row>(3) @ProdigyBonusManaRegen@&nbsp;%i:scaleManaRegen%</row><br><row>(4) @ProdigyBonusManaRegen@&nbsp;%i:scaleManaRegen%</row><br><row>(5) @ProdigyBonusManaRegen@&nbsp;%i:scaleManaRegen%; Đồng minh thấp Máu nhất sẽ hồi máu bằng @PercentDamageAllyHeal*100@% sát thương gây ra bởi các kỹ năng của tướng Phi Thường.</row>"
+    },
+    {
+      "name": "Tốc Kích",
+      "breakpoints": "2/3/4/5",
+      "desc": "Đội của bạn nhận thêm @TeamAS_1*100@% Tốc Độ Đánh. <br><br>Tướng Tốc Kích nhận nhiều hơn sau mỗi @Period_1@ giây, tối đa @Stacks_1@ lần.<br><br><row>(2) @SwiftieAS*100@%&nbsp;%i:scaleAS% mỗi cộng dồn</row><br><row>(3) @SwiftieAS*100@%&nbsp;%i:scaleAS% mỗi cộng dồn</row><br><row>(4) @SwiftieAS*100@%&nbsp;%i:scaleAS% mỗi cộng dồn</row><br><row>(5) @SwiftieAS*100@%&nbsp;%i:scaleAS% mỗi cộng dồn</row>"
+    },
+    {
+      "name": "Xạ Thuật Sư",
+      "breakpoints": "2/3/4",
+      "desc": "Đòn Đánh và Kỹ Năng của tướng Xạ Thuật Sư có thể nảy bật. Mỗi lần nảy sẽ gây một phần sát thương của lần nảy bật trước đó.<br><br><row>(2) @NumRichochets@ lần nảy; @RichochetDamage*100@% sát thương trước đó</row><br><row>(3) @NumRichochets@ lần nảy; @RichochetDamage*100@% sát thương của lần trước</row><br><row>(4) @NumRichochets@ lần nảy; @RichochetDamage*100@% sát thương của lần trước</row>"
+    },
+    {
+      "name": "True Damage",
+      "breakpoints": "3/5/5/3/5/5",
+      "desc": "Khi ở Mặt A, nhận Hào Nhoáng khi thắng giao tranh người chơi. Khi ở Mặt B, nhận Hào Nhoáng khi thua.<br><br>Mỗi @RoundsBetweenCashouts@ vòng, hãy chọn chuyển Hào Nhoáng thành phần thưởng hoặc Tiếp Tục Vươn Lên.<br><br><row><br><tftbold>Mặt A: Thắng</tftbold><br>3) Các thành viên True Damage gây @SideB_BonusTDPercent*100@% sát thương chuẩn cộng thêm. Nhận @SideB_BlingGainOnKill@ Hào Nhoáng khi hạ gục + @SideB_BlingGainOnWin@ nếu bạn thắng giao tranh.</row><br><row>5) @SideB_BonusTDPercent*100@% sát thương chuẩn. @SideB_BlingGainOnKill@ Hào Nhoáng khi hạ gục + @SideB_BlingGainOnWin@ nếu bạn thắng giao tranh.</row><br><row>5) @SideB_BonusTDPercent*100@% sát thương chuẩn. @SideB_BlingGainOnKill@ Hào Nhoáng khi hạ gục + @SideB_BlingGainOnWin@ nếu bạn thắng giao tranh.<br><TFTRadiantItemBonus>Kim Cương:</TFTRadiantItemBonus> KNOW MY NAME vang lên từ máy phát nhạc!<br><rules>Các thành viên True Damage gây 99% sát thương chuẩn cộng thêm và nhận gấp đôi hào nhoáng.</rules></row><br><row><br><tftbold>Mặt B: Thua</tftbold><br>3) Sau khi thua, nhận @SideA_BlingGainOnLoss@ Hào Nhoáng + @SideA_RepGainOnLoss@ cho mỗi trận thua liên tiếp ở Mặt B. Nếu bạn thắng, mất đi @SideA_BlingPercentLossOnWin*100@% Hào Nhoáng.</row><br><row>5) Mỗi vòng đấu sau giao tranh, hồi @SideA_HealEachRound_2@ Máu người chơi và nhận @SideA_XPGainEachRound_2@ XP.</row><br><row>5) Mỗi vòng sau giao tranh, hồi @SideA_HealEachRound_3@ Máu người chơi và nhận @SideA_XPGainEachRound_3@ XP.<br><TFTRadiantItemBonus>Kim Cương:</TFTRadiantItemBonus> GIANTS vang lên từ máy phát nhạc!<br><rules>Các thành viên True Damage gây 99% sát thương chuẩn cộng thêm và rớt ra vàng khi hạ gục.</rules></row>"
+    },
+    {
+      "name": "Cổ Điển",
+      "breakpoints": "2/4/6",
+      "desc": "Các tướng Cổ Điển sẽ <TFTKeyword>Mê Hoặc</TFTKeyword> kẻ địch theo những cách độc đáo. Họ nhận Khuếch Đại Sát Thương, tăng thêm @DAFromCaptivating_1*100@% sau mỗi @SecondsPerDA_1@ giây kẻ địch bị Mê Hoặc.<br><br><row>(2) @VirtuosoDA*100@%&nbsp;%i:scaleDA%; kẻ bị Mê Hoặc gây ít đi@CaptivateDamageReduction*100@% sát thương.</row><br><row>(4) @VirtuosoDA*100@%&nbsp;%i:scaleDA%; những kẻ bị Mê Hoặc sẽ ném hoa hồng khi bị hạ gục, hồi máu cho một tướng Cổ Điển bằng @VirtuosoHeal*100@%&nbsp;%i:scaleHealth%</row><br><row>(6) @VirtuosoDA*100@%&nbsp;%i:scaleDA%; những kẻ bị Mê Hoặc có @PercentCaptivateToBench*100@% tỉ lệ tham gia vào hàng chờ của bạn khi bị hạ gục.</row>"
+    },
+    {
+      "name": "Jazz",
+      "breakpoints": "2/3/4",
+      "desc": "Với mỗi tộc/hệ đang kích hoạt (trừ những tộc/hệ độc nhất), đội của bạn nhận thêm Máu và Khuếch Đại Sát Thương.<br><br><row>(2) @JazzHealthPercent*100@% %i:scaleHealth%, @JazzDamageAmp*100@% %i:scaleDA%</row><br><row>(3) @JazzHealthPercent*100@% %i:scaleHealth%, @JazzDamageAmp*100@% %i:scaleDA%</row><br><row>(4) Tướng Jazz nhận thêm @JazzChampionBonus*100@% từ hiệu ứng này.</row>"
+    },
+    {
+      "name": "Tango",
+      "breakpoints": "1",
+      "desc": "Twisted Fate chọn đồng minh gần nhất làm Bạn Nhảy Tango. Cả hai bùng cháy đam mê, nhận thêm @TraitAttackSpeed*100@% Tốc Độ Đánh. Sát thương của họ gây <TFTKeyword>Thiêu Đốt</TFTKeyword> @BurnPercent@% và áp dụng <TFTKeyword>Vết Thương Sâu</TFTKeyword> @WoundPercent@% lên kẻ địch trong @Duration@ giây."
+    },
+    {
+      "name": "Synthwave",
+      "breakpoints": "1",
+      "desc": "Ở @UniqueTrait_HealthThreshold*100@% Máu, nhận Lá Chắn trong @UniqueTrait_ShieldDuration@ giây tương đương với @UniqueTrait_PercentHealShieldRepeat*100@% lượng Hồi Máu và Lá Chắn nhận được trong giao tranh này."
+    },
+    {
+      "name": "Emo",
+      "breakpoints": "1",
+      "desc": "Amumu nhận @BonusArmorMR_1@/@BonusArmorMR_2@/@BonusArmorMR_3@ Giáp và Kháng Phép nếu bắt đầu giao tranh mà không có đồng minh liền kề."
+    },
+    {
+      "name": "Disco",
+      "breakpoints": "1",
+      "desc": "Đội của bạn hồi @PercentHealthPerSecond*100@% Máu tối đa mỗi giây. <br><br>Tiến vào trạng thái Cơn Sốt Disco sau @CastRequirement@ lần thi triển, cho đội của bạn @PercentAttackSpeed*100@% Tốc Độ Đánh."
+    },
+    {
+      "name": "Du Dương",
+      "breakpoints": "1",
+      "desc": "Trong @UniqueTraitSeconds@ giây đầu tiên của giao tranh, Gwen mạnh nhất của bạn sẽ được Màn Sương bao bọc và không thể bị các đòn đánh chọn làm mục tiêu. Đồng đội tăng @UniqueTraitDR*100@% Chống Chịu khi đứng trong Màn Sương."
+    },
+    {
+      "name": "Phối Nhịp",
+      "breakpoints": "1",
+      "desc": "Ở mức @Trait_PercentHealthTransform*100@% Máu, Rell lên ngựa và hồi đầy máu trong @Trait_ReviveTime@ giây.<br><br>Khi cưỡi ngựa, Năng Lượng tối đa của cô giảm đi @Trait_MaxManaReduction@ và mỗi đòn đánh thứ 3 sẽ gây sát thương phép trên một đường thẳng bằng @GenericCalc1@/@GenericCalc2@/@Trait_LineDamagePercentArmorMR_Level3*100@% tổng Giáp và Kháng Phép của cô. "
+    },
+    {
+      "name": "R&B",
+      "breakpoints": "1/2",
+      "desc": "<row>(1) Đội của bạn chịu ít hơn @AbilityDamageBlocked*100@% sát thương từ các Kỹ Năng.</row><br><row>(2) Mel và Rell mạnh nhất của bạn được liên kết linh hồn. @DamageRedirection_1*100@% sát thương Mel phải nhận sẽ được chuyển sang Rell. Rell hồi máu bằng @MelGunblade_1*100@% sát thương do Mel gây ra.</row>"
+    },
+    {
+      "name": "Goth",
+      "breakpoints": "1",
+      "desc": "Trong mỗi giao tranh, lần đầu Zeri mạnh nhất của bạn gây sát thương lên kẻ địch, những con dơi hút máu sẽ đánh cắp @UniqueTraitADSteal*100@% Sức Mạnh Công Kích của mục tiêu và mang về cho cô."
+    },
+    {
+      "name": "Hãng Đĩa",
+      "breakpoints": "1",
+      "desc": "Nhận 1 Hợp Đồng Thu Âm ngay lập tức và sau mỗi @NumRounds@ vòng. Tướng được ký hợp đồng nhận @HeadlinerDA*100@% Khuếch Đại Sát Thương và điểm hạ gục của họ trao cho Dr. Mundo @PermanentHealth@ Máu vĩnh viễn.<br><br><rules>Tổng Máu:</rules> <rules>@GenericCalc1@</rules><rules></rules><br><rules>Hợp Đồng Tiếp Theo:</rules> <rules>@Stack2@</rules><rules>/</rules><rules>@NumRounds@</rules><br><br><rules>Hợp Đồng Thu Âm được trả lại khi bán hoặc đưa Nghệ Sĩ Thu Âm lên hàng chờ.</rules>"
+    },
+    {
+      "name": "Đồng Quê",
+      "breakpoints": "1",
+      "desc": "Bắt đầu giao tranh: Nếu Alistar mạnh nhất của bạn có trên @Country_HealthThreshold@ Máu cộng thêm, hắn nhận @Country_Durability*100@% Chống Chịu.<br><br><rules>Hiện Tại:</rules> <rules>@Stack7@</rules> %i:scaleHealth% <rules>Cộng Thêm</rules>"
+    },
+    {
+      "name": "Khuấy Động",
+      "breakpoints": "1",
+      "desc": "<row>Mỗi khi một tướng Hyperpop gây @DamageDealtPerHype@ sát thương hoặc chịu @DamageTakenPerHype@ sát thương, tích thêm 1 điểm Phấn Khích cho Hyperpop.<br><br><rules>Điểm Phấn Khích Đã Tích Trong Giao Tranh Này:</rules> <rules>@Stack@</rules></row>"
+    },
+    {
+      "name": "Indie",
+      "breakpoints": "1",
+      "desc": "Sau giao tranh, Seraphine thu hút người theo dõi mới, cho bạn 1 tướng ngẫu nhiên.<br> <br>Khi bạn nâng 1 tướng lên 3 sao, cô ấy trở thành Tân Binh, nâng cấp Kỹ Năng của mình và cho bạn 1 phần thưởng đặc biệt dành cho người đăng ký.<br><br>Sau khi nâng @RewardsForSecondUpgrade_1@ tướng lên 3 sao, cô ấy trở thành Siêu Sao!"
+    },
+    {
+      "name": "Tân Binh",
+      "breakpoints": "1",
+      "desc": "Sau giao tranh, Seraphine thu hút người theo dõi mới, cho bạn 1 tướng ngẫu nhiên.<br> <br>Khi bạn nâng 1 tướng lên 3 sao, cô ấy trở thành Tân Binh, nâng cấp Kỹ Năng của mình và cho bạn 1 phần thưởng đặc biệt dành cho người đăng ký.<br><br>Sau khi nâng @RewardsForSecondUpgrade_1@ tướng lên 3 sao, cô ấy trở thành Siêu Sao!"
+    },
+    {
+      "name": "Siêu Sao",
+      "breakpoints": "1",
+      "desc": "Sau giao tranh, Seraphine thu hút người theo dõi mới, cho bạn 1 tướng ngẫu nhiên. <br> <br>Khi bạn nâng 1 tướng lên 3 sao, cô ấy trở thành Tân Binh, nâng cấp Kỹ Năng của mình và cho bạn 1 phần thưởng đặc biệt dành cho người đăng ký. <br><br>Sau khi nâng @RewardsForSecondUpgrade_1@ tướng lên 3 sao, cô ấy trở thành Siêu Sao!"
+    },
+    {
+      "name": "Nhạc Sĩ",
+      "breakpoints": "1",
+      "desc": "Nhạc Cụ có thể xuất hiện trong Cửa Hàng của bạn! Mỗi bậc độ hiếm có 1 nhạc cụ.<br><br>Với mỗi nhạc cụ bạn sở hữu, đội của bạn nhận thêm @UniqueTrait_APPerInstrument*100@% Sức Mạnh Phép Thuật. Malzahar nhận gấp đôi.<br><br>Nếu đã gây @UniqueTrait_DamageDealt_TOOLTIPONLYEDITUNLOCKCONDITION@ sát thương và bạn sở hữu đủ 5 nhạc cụ, Malzahar sẽ sáng tác nên kiệt tác của mình, mở khóa Baron Nashor."
+    },
+    {
+      "name": "Nhà Sản Xuất",
+      "breakpoints": "1",
+      "desc": "Khi Sona được triển khai, chọn 1 ban nhạc để biểu diễn cùng, nhận tộc/hệ của ban nhạc đó.<br><br>Sona chuyển toàn bộ Sức Mạnh Công Kích và Tốc Độ Đánh cộng thêm thành Sức Mạnh Phép Thuật."
+    },
+    {
+      "name": "Collab",
+      "breakpoints": "3/5",
+      "desc": "Tướng Collab được truyền cảm hứng sau khi nhận hoặc gây sát thương @CollabDamageInstancesToTrigger@ lần, nhận Sức Mạnh Công Kích và Sức Mạnh Phép Thuật.<br><br>Mỗi @CollabInspirationToCashNum@ lần truyền cảm hứng trong giao tranh người chơi, nhận bản sao của tướng Collab. (@Stack@/@CollabInspirationToCashNum@)<br><br><row>(3) @CollabInspiredADAP*100@%&nbsp;%i:scaleAD%%i:scaleAP%</row><br><row>(5) @CollabInspiredADAP*100@%&nbsp;%i:scaleAD%%i:scaleAP%</row>"
+    },
+    {
+      "name": "Ân Phong",
+      "breakpoints": "1",
+      "desc": "Bắt Đầu Giao Tranh: Janna mạnh nhất của bạn phóng ra 1 cơn lốc di chuyển về phía trước, hất tung những kẻ địch trên đường bay trong @UniqueKnockupDuration_1@/@UniqueKnockupDuration_2@/@UniqueKnockupDuration_3@ giây."
+    },
+    {
+      "name": "8-Bit",
+      "breakpoints": "1",
+      "desc": "Ghi nhận lượng sát thương đội của bạn gây ra, sát thương của Miss Fortune sẽ được tính gấp ba. Khi bạn vượt qua mức điểm cao, nhận 1 phần thưởng.<br><br>Điểm Hiện Tại: @Stack@<br>{Set19.Unit.MissFortune.Tooltip.NextBreakpoint}<br><br>Điểm Cao:<br>{Set19.Unit.MissFortune.Tooltip.DimPre1} @BreakpointToPoints_1@<br>{Set19.Unit.MissFortune.Tooltip.DimPre2} @BreakpointToPoints_2@<br>{Set19.Unit.MissFortune.Tooltip.DimPre3} @BreakpointToPoints_3@<br>{Set19.Unit.MissFortune.Tooltip.DimPre4} @BreakpointToPoints_4@<br>{Set19.Unit.MissFortune.Tooltip.DimPre5} @BreakpointToPoints_5@<br>{Set19.Unit.MissFortune.Tooltip.DimPre6} @BreakpointToPoints_6@<br>{Set19.Unit.MissFortune.Tooltip.DimPre7} @BreakpointToPoints_7@<br>{Set19.Unit.MissFortune.Tooltip.DimPre8} @BreakpointToPoints_8@"
+    },
+    {
+      "name": "Mariachi",
+      "breakpoints": "1",
+      "desc": "Khi Nidalee có trên @HealthThresholdCougar_1*100@% Máu và thi triển Kỹ Năng, cô sẽ biến thành Dạng Báo và thi triển Tiệc Vồ Mồi. Nếu không, cô sẽ thi triển Vũ Điệu Đời Thường.<br><br>Bất cứ khi nào tụt xuống dưới @HealthThresholdHuman_1*100@% Máu, cô sẽ nhảy lùi ra xa và biến trở lại dạng Người."
+    },
+    {
+      "name": "Quái Vật Solo",
+      "breakpoints": "1",
+      "desc": "Baron Nashor chiếm 2 vị trí trong đội hình và không thể bị cản phá.<br><br>Sau lần đầu tiên Baron Nashor tung chiêu, hắn bao phủ bàn cờ trong tiếng hát, đánh cắp @UniqueTrait_StatSteal*100@% Sức Mạnh Công Kích, Sức Mạnh Phép Thuật, Tốc Độ Đánh và Tỉ Lệ Chí Mạng từ tất cả kẻ địch."
+    },
+    {
+      "name": "Freestyle",
+      "breakpoints": "1",
+      "desc": "Akali nhận một nội tại khác nhau ở mỗi mặt của đĩa nhạc True Damage. Mặt A sinh vàng. Mặt B hồi máu người chơi."
+    },
+    {
+      "name": "Nhạc Cụ",
+      "breakpoints": "Độc nhất",
+      "desc": "Thu thập cả 5 Nhạc Cụ để viết nên tuyệt tác của Malzahar và mở khóa Baron Nashor!<br><br>Không thể triển khai trong giao tranh."
+    },
+    {
+      "name": "Boy Band",
+      "breakpoints": "1",
+      "desc": "Rakan được hộ tống bởi @NumClones@ phân thân có thể đặt trên bàn đấu, mỗi phân thân sở hữu @CloneHealthMulitiplier*100@% Máu tối đa của Rakan, gây @CloneDamageMultiplier*100@% sát thương và sao chép các trang bị hoàn chỉnh, Trang Bị Ánh Sáng và trang bị Ấn của anh."
     }
   ],
   "comps": [

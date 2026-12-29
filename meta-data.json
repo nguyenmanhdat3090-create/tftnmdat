@@ -2,7 +2,7 @@
   "meta": {
     "patch": "19.1c",
     "setNumber": 19,
-    "lastUpdated": "21:45 29/12/2026 (UTC+7)",
+    "lastUpdated": "06:16 30/12/2026 (UTC+7)",
     "source": "MetaTFT Set 19 (Nhạc Hội Muôn Màu)"
   },
   "liveUnits": [
@@ -1044,8 +1044,8 @@
     },
     {
       "name": "Beach Pop",
-      "breakpoints": "Độc nhất",
-      "desc": "Nhận các nhạc cụ có thể đặt trên bàn đấu để cường hóa đồng minh liền kề. Đồng minh được cường hóa hồi @HPRegen_1*100@% Máu mỗi @RegenEveryXSeconds_1@ giây.<br><br>Tướng Beach Pop được cường hóa nhận Tốc Độ Đánh và hồi Năng Lượng mỗi @RegenEveryXSeconds_1@ giây.<br><br><row>Placeholder so validation lets me chuck it in</row>"
+      "breakpoints": "3/5/7",
+      "desc": "Nhận các nhạc cụ có thể đặt trên bàn đấu để cường hóa đồng minh liền kề. Đồng minh được cường hóa hồi @HPRegen_1*100@% Máu mỗi @RegenEveryXSeconds_1@ giây.<br><br>Tướng Beach Pop được cường hóa nhận Tốc Độ Đánh và hồi Năng Lượng mỗi @RegenEveryXSeconds_1@ giây.<br><br><row>3) 1 Nhạc Cụ; @AttackSpeed*100@%&nbsp;%i:scaleAS%, @ManaRegen@&nbsp;%i:scaleMana%</row><br><row>5) 2 Nhạc Cụ; @AttackSpeed*100@%&nbsp;%i:scaleAS%, @ManaRegen@&nbsp;%i:scaleMana%</row><br><row>7) VÀ cứ mỗi @OceanBreezeAfterXSeconds@ giây, một làn gió biển sẽ hồi @OceanBreezeHealing*100@%&nbsp;%i:scaleHealth% cho các tướng Beach Pop và cho họ @OceanBreezeMana@&nbsp;%i:scaleMana%</row>"
     },
     {
       "name": "Pentakill",
